@@ -90,10 +90,10 @@
       "startDate": "2016-08",
       "endDate": "2022-07",
       "achievements": [
-        "Ran A/B tests with product and design on a leading European automotive marketplace to learn what actually improved conversion and user satisfaction.",
-        "Made the architecture decisions and refactored the marketplace into reusable pieces for new markets, cutting time to market and making development 300% faster.",
+        "Ran A/B tests with product and design on a leading European automotive marketplace, improving conversion.",
+        "Made the architecture decisions and refactored the marketplace into reusable pieces for new markets, cutting the time to open a new market from two sprints to one afternoon.",
         "Led the integration of a new authentication solution across the mobile app and its microservices, running in Docker, for a South American airline with more than 1 million users. Negative app-store reviews dropped by 70%.",
-        "Built an automated testing system for an asynchronous fintech platform running as microservices on Docker and Kubernetes. Reported defects fell by 80% and the team could release to production with confidence.",
+        "Built an automated testing system for an asynchronous fintech platform running as microservices on Docker and Kubernetes. Before it, 8 out of 10 deploys introduced bugs in production; afterwards, errors were caught in the pipeline and the team could release to production with confidence.",
         "Worked across React, Vue, TypeScript, Java, Kotlin and Scala, with PostgreSQL in every project, using TDD, CI/CD, clean code, domain-driven design and evolutionary architecture.",
         "Created and led Prototype.lab(), an internal program that paired available consultants with entrepreneurs and artists, guiding the team through the architecture and implementation of fast, user-centered prototypes."
       ]
