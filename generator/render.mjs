@@ -254,16 +254,22 @@ const renderDesignCard = (design, designIndex) => `
   </li>
 `;
 
-export const buildSiteIndex = (designs) => `<!doctype html>
+export const createPdfFileName = (name) =>
+  `${name
+    .normalize("NFD")
+    .replaceAll(/\p{Diacritic}/gu, "")
+    .replaceAll(" ", "_")}_CV.pdf`;
+
+export const buildSiteIndex = (content, designs) => `<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="${designs.length} visual resume directions for Denisse Suárez."
+      content="${designs.length} visual resume directions for ${content.identity.name}."
     />
-    <title>Denisse Suárez | Resume Design Lab</title>
+    <title>${content.identity.name} | Resume Design Lab</title>
     <style>${siteIndexStyles}</style>
   </head>
   <body>
@@ -282,7 +288,7 @@ export const buildSiteIndex = (designs) => `<!doctype html>
           <li>
             <strong>Applicant tracking system friendly</strong>
             <a href="./ats.html">ATS HTML</a>
-            <a href="./Denisse_Suarez_CV.pdf">ATS PDF</a>
+            <a href="./${createPdfFileName(content.identity.name)}">ATS PDF</a>
           </li>
         </ul>
       </section>

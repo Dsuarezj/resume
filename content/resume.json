@@ -1,0 +1,130 @@
+{
+  "identity": {
+    "name": "Denisse Suárez",
+    "title": "Senior Product Engineer",
+    "specialization": "Full-Stack · System Design · Cloud · Security",
+    "introduction": "I build products end to end, and the reusable pieces that let them grow. Most of my work happens where product decisions and architecture meet."
+  },
+  "contact": {
+    "location": "Barcelona, Spain",
+    "links": [
+      {
+        "type": "email",
+        "label": "den.sua.j@gmail.com",
+        "href": "mailto:den.sua.j@gmail.com"
+      },
+      {
+        "type": "github",
+        "label": "github.com/Dsuarezj",
+        "href": "https://github.com/Dsuarezj"
+      },
+      {
+        "type": "linkedin",
+        "label": "linkedin.com/in/denisse-suarez",
+        "href": "https://www.linkedin.com/in/denisse-suarez/"
+      }
+    ]
+  },
+  "summary": "Product engineer with more than 10 years building secure, scalable web products across frontend and backend. I like owning a problem from the first proof of concept to production: understanding what users need, making the technical decisions and shipping. I choose the architecture that fits the context, not the trend, and I turn repetitive work into reusable tools and automation so quality holds as the product grows. I use AI where it actually pays off and work with relational and non-relational databases. I believe a team’s health is the product’s health, so I help shape the practices and ways of working that make a team high-performing.",
+  "skills": [
+    {
+      "category": "Languages",
+      "items": ["TypeScript", "JavaScript", "Java", "Kotlin", "Scala"]
+    },
+    {
+      "category": "Data",
+      "items": ["PostgreSQL", "DynamoDB", "SQL"]
+    },
+    {
+      "category": "Frameworks & CMS",
+      "items": ["React", "Astro", "Spring Boot", "Node.js", "Storyblok", "Sitecore"]
+    },
+    {
+      "category": "Architecture & cloud",
+      "items": [
+        "System design",
+        "Microservices",
+        "Distributed systems",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Vercel",
+        "CDN",
+        "REST APIs",
+        "Domain-driven design",
+        "Application security"
+      ]
+    },
+    {
+      "category": "Quality & delivery",
+      "items": [
+        "Playwright",
+        "Vitest",
+        "JUnit",
+        "TDD",
+        "CI/CD",
+        "Visual regression testing",
+        "Observability",
+        "Refactoring"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Product Engineer",
+      "company": "Porsche Digital",
+      "location": "Barcelona, Spain",
+      "startDate": "2022-08",
+      "endDate": "Present",
+      "achievements": [
+        "Took Porsche’s subscription platform from proof of concept to production in Germany, its largest market. Built on Java microservices and DynamoDB, it cut operating time by more than 80%.",
+        "Built Porsche’s Digital Journey Builder, a content platform serving 85 markets and 14 languages, as reusable Astro, React and Node.js modules and Storyblok schemas, accessible by default. Editors now launch pages across markets without technical intervention.",
+        "Defined the strategy and built the AI-assisted TypeScript tooling for the migration of more than 20,000 website pages from Sitecore to Storyblok, with the site live the whole time. Automated content and visual comparison cut testing from 40 hours to 2, kept quality at 99.9% and helped finish in 8 months instead of 11.",
+        "As security champion, shaped architecture decisions for China-market compliance, secure backend integrations, CDN (content delivery network) behavior and abuse protection. Moved image-rich pages to Incremental Static Regeneration (ISR), bringing delivery down from seconds to milliseconds."
+      ]
+    },
+    {
+      "role": "Senior Software Developer",
+      "company": "Thoughtworks",
+      "location": "Barcelona, Spain & Quito, Ecuador",
+      "startDate": "2016-08",
+      "endDate": "2022-07",
+      "achievements": [
+        "Ran A/B tests with product and design on a leading European automotive marketplace to learn what actually improved conversion and user satisfaction.",
+        "Made the architecture decisions and refactored the marketplace into reusable pieces for new markets, cutting time to market and making development 300% faster.",
+        "Led the integration of a new authentication solution across the mobile app and its microservices, running in Docker, for a South American airline with more than 1 million users. Negative app-store reviews dropped by 70%.",
+        "Built an automated testing system for an asynchronous fintech platform running as microservices on Docker and Kubernetes. Reported defects fell by 80% and the team could release to production with confidence.",
+        "Worked across React, Vue, TypeScript, Java, Kotlin and Scala, with PostgreSQL in every project, using TDD, CI/CD, clean code, domain-driven design and evolutionary architecture.",
+        "Created and led Prototype.lab(), an internal program that paired available consultants with entrepreneurs and artists, guiding the team through the architecture and implementation of fast, user-centered prototypes."
+      ]
+    }
+  ],
+  "entrepreneurship": {
+    "role": "Founder & Product Owner",
+    "company": "Mi Bus UIO",
+    "location": "Quito, Ecuador",
+    "startDate": "2015",
+    "endDate": "2016",
+    "achievements": [
+      "Defined the product and led delivery of a trip-planning platform for Quito’s public transport, including a prototype that collected and displayed real-time bus data.",
+      "Coordinated more than 500 community volunteers who mapped the city’s bus routes with an app built for the job.",
+      "Won first place in both the 2015 Quito App Challenge and the 2015 Innova Quito Social Innovation competition."
+    ]
+  },
+  "education": {
+    "qualification": "Electronics and Control Engineering",
+    "institution": "Escuela Politécnica Nacional",
+    "location": "Quito, Ecuador",
+    "graduationDate": "2016"
+  },
+  "languages": [
+    {
+      "language": "Spanish",
+      "proficiency": "Native"
+    },
+    {
+      "language": "English",
+      "proficiency": "Professional proficiency"
+    }
+  ]
+}

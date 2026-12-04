@@ -65,9 +65,15 @@ export const renderContact = (identity, contact) => `
   </address>
 `;
 
+const createInitials = (name) =>
+  name
+    .split(" ")
+    .map((word) => word[0])
+    .join("");
+
 export const renderHeader = (identity, contact, variant) => `
   <header class="resume-header">
-    ${variant !== "ats" ? '<div class="identity-mark" aria-hidden="true">DS</div>' : ""}
+    ${variant !== "ats" ? `<div class="identity-mark" aria-hidden="true">${escapeHtml(createInitials(identity.name))}</div>` : ""}
     <div class="identity">
       ${
         variant !== "ats"

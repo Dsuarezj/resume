@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 
-import { resumeContent } from "../content.mjs";
+import resumeContent from "../content/resume.json" with { type: "json" };
 import { resumeDesigns } from "./designs.mjs";
-import { buildResumeDocument, buildSiteIndex } from "./render.mjs";
+import { buildResumeDocument, buildSiteIndex, createPdfFileName } from "./render.mjs";
 
 describe("resume document", () => {
   it("should render the single combined content when using either presentation", () => {
@@ -117,7 +117,7 @@ describe("resume document", () => {
   });
 
   it("should list every design with a link to the single ATS version when building the site index", () => {
-    const siteIndex = buildSiteIndex(resumeDesigns);
+    const siteIndex = buildSiteIndex(resumeContent, resumeDesigns);
 
     expect(siteIndex).toContain('href="./ats.html"');
     expect(siteIndex).toContain('href="./Denisse_Suarez_CV.pdf"');
@@ -130,5 +130,18 @@ describe("resume document", () => {
     expect(siteIndex).not.toContain("current/");
     expect(siteIndex).not.toContain("refined/");
     expect(siteIndex).not.toContain("editions");
+  });
+
+  it("should take the name, initials and PDF file name from the content when the name changes", () => {
+    const renamedContent = { ...resumeContent, identity: { ...resumeContent.identity, name: "Ana María López" } };
+
+    const siteIndex = buildSiteIndex(renamedContent, resumeDesigns);
+    const workbenchDocument = buildResumeDocument(renamedContent, "workbench");
+
+    expect(createPdfFileName("Ana María López")).toBe("Ana_Maria_Lopez_CV.pdf");
+    expect(siteIndex).toContain("<title>Ana María López | Resume Design Lab</title>");
+    expect(siteIndex).toContain('href="./Ana_Maria_Lopez_CV.pdf"');
+    expect(siteIndex).not.toContain("Denisse");
+    expect(workbenchDocument).toContain('<div class="identity-mark" aria-hidden="true">AML</div>');
   });
 });

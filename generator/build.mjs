@@ -4,9 +4,9 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 
 import { chromium } from "playwright";
 
-import { resumeContent } from "../content.mjs";
+import resumeContent from "../content/resume.json" with { type: "json" };
 import { resumeDesigns } from "./designs.mjs";
-import { buildResumeDocument, buildSiteIndex } from "./render.mjs";
+import { buildResumeDocument, buildSiteIndex, createPdfFileName } from "./render.mjs";
 
 const siteDirectory = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -42,7 +42,7 @@ const exportAtsPdf = async () => {
   const page = await browser.newPage();
   await page.goto(pathToFileURL(resolve(siteDirectory, "ats.html")).href);
   await page.pdf({
-    path: resolve(siteDirectory, "Denisse_Suarez_CV.pdf"),
+    path: resolve(siteDirectory, createPdfFileName(resumeContent.identity.name)),
     preferCSSPageSize: true,
     printBackground: true,
     tagged: true
@@ -52,7 +52,7 @@ const exportAtsPdf = async () => {
 };
 
 await Promise.all([
-  writeFile(resolve(siteDirectory, "index.html"), buildSiteIndex(resumeDesigns)),
+  writeFile(resolve(siteDirectory, "index.html"), buildSiteIndex(resumeContent, resumeDesigns)),
   writeFile(resolve(siteDirectory, ".nojekyll"), ""),
   writeSitePages()
 ]);

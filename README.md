@@ -11,7 +11,7 @@ in the skills and experience, so it is the version to use when applying.
 ## Structure
 
 ```text
-content.mjs            Single source of content for every page (edit this)
+content/resume.json    Single source of content for every page (edit this)
 generator/             Code that renders the pages (components, designs, build, tests)
 index.html             Generated menu with every design
 ats.html               Generated ATS version
@@ -40,8 +40,9 @@ top of the page links to the ATS HTML and PDF.
 
 ## Update the content
 
-1. Edit `content.mjs`. It holds one object, `resumeContent`, with `identity`, `contact`, `summary`,
-   `skills`, `experience`, `entrepreneurship`, `education` and `languages`.
+1. Edit `content/resume.json`. It holds `identity`, `contact`, `summary`, `skills`, `experience`,
+   `entrepreneurship`, `education` and `languages`. The name also drives the page titles, the
+   initials mark and the PDF file name (`Denisse Suárez` becomes `Denisse_Suarez_CV.pdf`).
 2. Run `npm run build` to regenerate every page and the PDF.
 3. Commit and push. GitHub Pages republishes the new version.
 
@@ -81,4 +82,4 @@ update the expected total in `generator/resume.test.ts`, then run `npm test` and
 
 GitHub Pages sites are public. This resume publishes no phone number and no portrait: the only
 contact links are email, GitHub and LinkedIn. Keep it that way — do not add a phone number or a
-portrait to `content.mjs` before publishing.
+portrait to `content/resume.json` before publishing.
