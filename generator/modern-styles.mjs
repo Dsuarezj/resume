@@ -360,11 +360,6 @@ export const modernStyles = `
     border: 1px solid var(--line);
   }
 
-  .skill-group:nth-child(2),
-  .skill-group:nth-child(3) {
-    transform: translateY(1rem);
-  }
-
   .skill-group h3 {
     margin-bottom: 1.25rem;
     color: var(--pink);
@@ -547,11 +542,6 @@ export const modernStyles = `
     .languages ul {
       grid-template-columns: 1fr;
       gap: 1rem;
-    }
-
-    .skill-group:nth-child(2),
-    .skill-group:nth-child(3) {
-      transform: none;
     }
 
     .languages li {
