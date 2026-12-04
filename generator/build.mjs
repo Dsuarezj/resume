@@ -2,9 +2,8 @@ import { mkdir, rm, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-import { chromium } from "playwright";
-
 import resumeContent from "../content/resume.json" with { type: "json" };
+import { launchBrowser } from "./browser.mjs";
 import { resumeDesigns } from "./designs.mjs";
 import { buildResumeDocument, buildSiteIndex, createPdfFileName } from "./render.mjs";
 
@@ -28,17 +27,7 @@ const writeSitePages = async () => {
 };
 
 const exportAtsPdf = async () => {
-  // Prefer the locally installed Google Chrome (the original behaviour);
-  // fall back to a Chrome/Chromium binary named by CHROME_EXECUTABLE_PATH,
-  // then to Playwright's bundled Chromium, so the build also works on
-  // machines without Chrome installed.
-  const browser = await chromium
-    .launch({ channel: "chrome" })
-    .catch(() =>
-      process.env.CHROME_EXECUTABLE_PATH
-        ? chromium.launch({ executablePath: process.env.CHROME_EXECUTABLE_PATH })
-        : chromium.launch()
-    );
+  const browser = await launchBrowser();
   const page = await browser.newPage();
   await page.goto(pathToFileURL(resolve(siteDirectory, "ats.html")).href);
   await page.pdf({

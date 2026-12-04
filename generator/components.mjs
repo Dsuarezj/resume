@@ -128,9 +128,8 @@ export const renderSkills = (skills) => `
   </section>
 `;
 
-const renderRole = (role, roleIndex) => `
+const renderRole = (role) => `
   <article class="role">
-    <div class="role-marker" aria-hidden="true">${String(roleIndex + 1).padStart(2, "0")}</div>
     <div class="role-content">
       <header class="role-header">
         <div>
@@ -156,7 +155,7 @@ export const renderExperience = (experience) => `
   >
     <h2 id="professional-experience-title">Professional Experience</h2>
     <div class="timeline">
-      ${experience.map((role, roleIndex) => renderRole(role, roleIndex)).join("")}
+      ${experience.map(renderRole).join("")}
     </div>
   </section>
 `;
@@ -164,7 +163,7 @@ export const renderExperience = (experience) => `
 export const renderEntrepreneurship = (entrepreneurship) => `
   <section class="resume-section entrepreneurship" aria-labelledby="entrepreneurship-title">
     <h2 id="entrepreneurship-title">Entrepreneurial Experience</h2>
-    ${renderRole(entrepreneurship, 0)}
+    ${renderRole(entrepreneurship)}
   </section>
 `;
 

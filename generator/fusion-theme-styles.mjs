@@ -169,12 +169,6 @@ export const workbenchStyles = `
     font-weight: 500;
   }
 
-
-  .role-marker {
-    color: #19201b;
-    border-radius: 0.35rem;
-  }
-
   .company {
     color: var(--secondary);
   }
@@ -252,8 +246,6 @@ export const casebookStyles = `
     border-bottom: 1px solid var(--line);
   }
 
-
-
   .timeline {
     gap: 1.5rem;
   }
@@ -269,10 +261,6 @@ export const casebookStyles = `
 
   .role:nth-child(2) {
     animation-delay: 120ms;
-  }
-
-  .role-marker {
-    display: none;
   }
 
   .role-content {
@@ -429,7 +417,6 @@ export const editorialArchStyles = `
     line-height: 0.8;
   }
 
-
   .role-header h3,
   .education h3 {
     font-family: var(--serif);
@@ -438,11 +425,6 @@ export const editorialArchStyles = `
 
   .dates {
     color: var(--accent);
-  }
-
-  .role-marker {
-    color: #fff8f6;
-    border-radius: 50% 50% 0.25rem 0.25rem;
   }
 
   .company {
@@ -518,13 +500,6 @@ export const nordicSidebarStyles = `
     padding-bottom: 0.75rem;
     letter-spacing: 0.06em;
     border-bottom: 1px solid var(--line);
-  }
-
-
-
-  .role-marker {
-    color: var(--surface);
-    border-radius: 50%;
   }
 
   .role-header {
@@ -619,22 +594,6 @@ export const bauhausPosterStyles = `
     border-bottom: 3px solid var(--accent);
   }
 
-
-
-
-
-
-  .role-marker {
-    color: #ffffff;
-    border-radius: 50%;
-  }
-
-  .role:nth-child(2n) .role-marker {
-    color: var(--text);
-    background: var(--yellow);
-    border-radius: 0;
-  }
-
   .achievements li::marker {
     color: var(--accent);
   }
@@ -681,9 +640,9 @@ export const bauhausPosterStyles = `
 
   @media (max-width: 760px) {
     .resume-header::after {
-      top: 1.5rem;
+      top: 1rem;
       right: 1.5rem;
-      width: 4.5rem;
+      width: 3.5rem;
     }
 
     .details {
@@ -748,16 +707,9 @@ export const evergreenStyles = `
     color: var(--muted);
   }
 
-
-
   .role-header h3 {
     font-family: var(--serif);
     font-weight: 400;
-  }
-
-  .role-marker {
-    color: var(--peach);
-    border-radius: 50%;
   }
 
   .dates {
@@ -874,14 +826,6 @@ export const terminalWindowStyles = `
     font-size: clamp(1.05rem, 2vw, 1.35rem);
     font-weight: 500;
     border-left: 2px solid var(--line);
-  }
-
-
-
-
-  .role-marker {
-    color: var(--background);
-    border-radius: 0.35rem;
   }
 
   .achievements {

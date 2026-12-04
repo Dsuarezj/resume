@@ -80,10 +80,6 @@ export const amberTerminalStyles = `
     content: "## ";
   }
 
-  .role-marker {
-    color: var(--background);
-  }
-
   .achievements {
     list-style: none;
   }
@@ -186,15 +182,6 @@ export const swissGridStyles = `
   .resume-section > h2 {
     margin-bottom: 0;
     color: var(--text);
-  }
-
-  .role-marker {
-    width: auto;
-    height: auto;
-    place-items: start;
-    color: var(--accent);
-    background: transparent;
-    font-size: 2rem;
   }
 
   .role-header {
@@ -348,17 +335,6 @@ export const memphisStyles = `
     border: 3px solid var(--line);
   }
 
-  .role-marker {
-    color: var(--text);
-    background: var(--teal);
-    border: 3px solid var(--line);
-    border-radius: 50%;
-  }
-
-  .role:nth-child(even) .role-marker {
-    background: var(--sun);
-  }
-
   .achievements {
     list-style: none;
   }
@@ -420,6 +396,14 @@ export const memphisStyles = `
 
     .contact {
       transform: none;
+    }
+
+    .resume {
+      border-radius: 1rem;
+    }
+
+    .section-navigation {
+      border-radius: 0.75rem;
     }
   }
 `;
@@ -498,13 +482,6 @@ export const zenStyles = `
     font-weight: 300;
   }
 
-  .role-marker {
-    width: 0.5rem;
-    height: 3rem;
-    color: transparent;
-    background: var(--accent);
-  }
-
   .role-header {
     border-bottom: 1px solid var(--line);
   }
@@ -548,6 +525,10 @@ export const zenStyles = `
       top: 1.75rem;
       right: 1.5rem;
       width: 56px;
+    }
+
+    .section-navigation {
+      letter-spacing: 0.06em;
     }
   }
 `;
@@ -643,10 +624,6 @@ export const broadsheetStyles = `
 
   .role {
     display: block;
-  }
-
-  .role-marker {
-    display: none;
   }
 
   .role-header {
@@ -783,12 +760,6 @@ export const auroraGlassStyles = `
     color: #7af5dd;
   }
 
-  .role-marker {
-    color: var(--background);
-    background: linear-gradient(135deg, #9d8cff, #7af5dd);
-    border-radius: 1rem;
-  }
-
   .achievements {
     list-style: none;
   }
@@ -912,14 +883,8 @@ export const pixelArcadeStyles = `
   }
 
   .resume-section > h2::before {
-    content: "▶ LEVEL · ";
+    content: "▶ ";
     color: var(--accent);
-  }
-
-  .role-marker {
-    color: var(--line);
-    background: var(--coin);
-    border: 3px solid var(--line);
   }
 
   .achievements {

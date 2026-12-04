@@ -292,25 +292,6 @@ export const modernStyles = `
     gap: clamp(4rem, 8vw, 7rem);
   }
 
-  .role {
-    display: grid;
-    grid-template-columns: 4rem minmax(0, 1fr);
-    gap: clamp(1.25rem, 4vw, 3rem);
-  }
-
-  .role-marker {
-    display: grid;
-    width: 4rem;
-    height: 2.1rem;
-    place-items: center;
-    color: var(--background);
-    background: var(--pink);
-    font-family: var(--mono);
-    font-size: 0.75rem;
-    font-weight: 900;
-    transform: rotate(-3deg);
-  }
-
   .role-header {
     display: flex;
     align-items: flex-start;
@@ -420,10 +401,6 @@ export const modernStyles = `
     border-color: var(--lime);
   }
 
-  .entrepreneurship .role-marker {
-    background: var(--lime);
-  }
-
   .education-content {
     display: flex;
     align-items: flex-start;
@@ -493,9 +470,7 @@ export const modernStyles = `
     }
 
     .section-navigation a {
-      padding: 0.9rem;
       border-right: 0;
-      border-bottom: 1px solid var(--line);
     }
 
     .resume-header {
@@ -546,14 +521,6 @@ export const modernStyles = `
     .summary p {
       font-size: 1.35rem;
       line-height: 1.4;
-    }
-
-    .role {
-      display: block;
-    }
-
-    .role-marker {
-      margin-bottom: 1.25rem;
     }
 
     .role-header,

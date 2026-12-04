@@ -17,6 +17,7 @@ import {
   workbenchStyles
 } from "./fusion-theme-styles.mjs";
 import { modernStyles as consoleStyles } from "./modern-styles.mjs";
+import { portfolioMobileStyles } from "./portfolio-base-styles.mjs";
 import { referenceBaseStyles, referenceThemeStyles } from "./reference-styles.mjs";
 import {
   bauhausStyles,
@@ -82,7 +83,7 @@ const referenceDesigns = [
   styles: referenceStyles
 }));
 
-export const resumeDesigns = [
+const portfolioDesigns = [
   {
     id: "console",
     name: "Console",
@@ -271,6 +272,7 @@ export const resumeDesigns = [
     animated: true,
     outputFile: "terminal-window.html",
     styles: terminalWindowStyles
-  },
-  ...referenceDesigns
-];
+  }
+].map((design) => ({ ...design, styles: `${design.styles}\n${portfolioMobileStyles}` }));
+
+export const resumeDesigns = [...portfolioDesigns, ...referenceDesigns];

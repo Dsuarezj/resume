@@ -23,8 +23,7 @@ export const atsStyles = `
   }
 
   .skip-link,
-  .section-navigation,
-  .role-marker {
+  .section-navigation {
     display: none;
   }
 

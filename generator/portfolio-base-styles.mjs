@@ -142,22 +142,6 @@ export const portfolioBaseStyles = `
     gap: clamp(4rem, 8vw, 7rem);
   }
 
-  .role {
-    display: grid;
-    grid-template-columns: 4rem minmax(0, 1fr);
-    gap: clamp(1.25rem, 4vw, 3rem);
-  }
-
-  .role-marker {
-    display: grid;
-    width: 4rem;
-    height: 4rem;
-    place-items: center;
-    color: var(--surface);
-    background: var(--accent);
-    font-weight: 900;
-  }
-
   .role-header {
     display: flex;
     align-items: flex-start;
@@ -289,15 +273,8 @@ export const portfolioBaseStyles = `
       padding: 3.75rem 1.5rem;
     }
 
-    .summary,
-    .role {
+    .summary {
       display: block;
-    }
-
-    .role-marker {
-      width: 3rem;
-      height: 3rem;
-      margin-bottom: 1.25rem;
     }
 
     .role-header,
@@ -313,6 +290,56 @@ export const portfolioBaseStyles = `
     .skill-groups,
     .languages ul {
       grid-template-columns: 1fr;
+    }
+  }
+`;
+
+// Appended after each theme so it wins over theme-specific mark positioning.
+export const portfolioMobileStyles = `
+  @media (max-width: 760px) {
+    body {
+      padding: 0.75rem;
+    }
+
+    body .section-navigation {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.25rem;
+      padding: 0 0.5rem;
+      margin-bottom: 0.75rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    body .section-navigation a {
+      flex: none;
+      padding: 0.75rem 0.5rem;
+      white-space: nowrap;
+    }
+
+    body .section-navigation a::before,
+    body .section-navigation a::after {
+      content: none;
+    }
+
+    .resume .resume-header {
+      padding-inline: 1.75rem;
+    }
+
+    .resume .identity-mark {
+      position: relative;
+      inset: auto;
+      width: fit-content;
+      margin: -3rem 0 1.5rem auto;
+      line-height: 1;
+    }
+  }
+
+  @media (max-width: 370px) {
+    body .section-navigation a {
+      padding-inline: 0.2rem;
+      font-size: 0.68rem;
+      letter-spacing: 0;
     }
   }
 `;

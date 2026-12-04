@@ -72,14 +72,6 @@ export const minimalStyles = `
     color: var(--muted);
   }
 
-  .role-marker {
-    height: 1.5rem;
-    color: var(--text);
-    background: transparent;
-    border-top: 1px solid var(--text);
-    font-size: 0.75rem;
-  }
-
   .achievements {
     list-style: none;
   }
@@ -212,16 +204,6 @@ export const bauhausStyles = `
     font-size: 1rem;
   }
 
-  .role-marker {
-    border: 3px solid var(--text);
-    border-radius: 50%;
-  }
-
-  .role:nth-child(even) .role-marker {
-    color: var(--text);
-    background: var(--yellow);
-  }
-
   .role-header {
     border-bottom: 4px solid var(--text);
   }
@@ -247,8 +229,11 @@ export const bauhausStyles = `
   }
 
   .skill-group:nth-child(3) {
-    color: var(--surface);
     background: var(--blue);
+  }
+
+  .skill-group:nth-child(3) h3 {
+    color: var(--surface);
   }
 
   .skill-group:nth-child(4) {
@@ -256,6 +241,7 @@ export const bauhausStyles = `
   }
 
   .skill-group li {
+    color: var(--text);
     background: var(--surface);
     border: 2px solid var(--text);
   }
@@ -341,10 +327,6 @@ export const scandinavianStyles = `
 
   .resume-section > h2 {
     color: var(--accent);
-  }
-
-  .role-marker {
-    border-radius: 50%;
   }
 
   .achievements {
@@ -442,10 +424,6 @@ export const productStudioStyles = `
 
   .summary p {
     color: var(--accent);
-  }
-
-  .role-marker {
-    border-radius: 0.75rem;
   }
 
   .achievements {
@@ -584,11 +562,6 @@ export const brutalistStyles = `
     font-size: 1rem;
   }
 
-  .role-marker {
-    border: 3px solid var(--text);
-    box-shadow: 4px 4px 0 var(--text);
-  }
-
   .role-header {
     border-bottom: 4px solid var(--text);
   }
@@ -724,15 +697,6 @@ export const blueprintStyles = `
     border-bottom: 1px solid var(--line);
   }
 
-  .resume-section > h2::before {
-    content: "SECTION::";
-  }
-
-  .role-marker {
-    color: var(--background);
-    clip-path: polygon(15% 0, 100% 0, 100% 75%, 85% 100%, 0 100%, 0 25%);
-  }
-
   .achievements {
     list-style: none;
   }
@@ -749,10 +713,6 @@ export const blueprintStyles = `
 
   .skill-group {
     border: 1px solid var(--line);
-  }
-
-  .skill-group h3::before {
-    content: "MODULE_";
   }
 
   .skill-group li {

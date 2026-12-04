@@ -90,6 +90,16 @@ describe("resume document", () => {
     }
   });
 
+  it("should not number the roles when rendering any design", () => {
+    for (const design of resumeDesigns) {
+      const designDocument = buildResumeDocument(resumeContent, design.id);
+
+      expect(designDocument).not.toContain("role-marker");
+      expect(designDocument).not.toContain("LEVEL");
+      expect(designDocument).not.toContain("SECTION::");
+    }
+  });
+
   it("should not ship an interactive script now that no design has impact commands", () => {
     const workbenchDocument = buildResumeDocument(resumeContent, "workbench");
     const minimalDocument = buildResumeDocument(resumeContent, "minimal");

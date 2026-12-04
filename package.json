@@ -6,6 +6,7 @@
   "description": "Static resume site generated from a single content file and published with GitHub Pages.",
   "scripts": {
     "build": "node generator/build.mjs",
+    "screenshots": "node generator/screenshots.mjs",
     "test": "vitest run",
     "lint": "biome check --write ."
   },
