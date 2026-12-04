@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="28 visual resume directions for Denisse Suárez."
+    />
+    <title>Denisse Suárez | Resume Design Lab</title>
+    <style>
+  :root {
+    color-scheme: dark;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    background: #08090d;
+    color: #f2f4e8;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    max-width: 1200px;
+    padding: clamp(1.25rem, 5vw, 5rem);
+    margin: 0 auto;
+  }
+
+  header {
+    max-width: 850px;
+    margin-bottom: 3rem;
+  }
+
+  h1 {
+    margin: 0 0 1rem;
+    font-size: clamp(2.5rem, 7vw, 6rem);
+    letter-spacing: -0.07em;
+    line-height: 0.95;
+  }
+
+  header p {
+    color: #a9adbd;
+    line-height: 1.7;
+  }
+
+  h2 {
+    margin: 0 0 1rem;
+    color: #48dcff;
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  section {
+    margin-bottom: 3rem;
+  }
+
+  ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  .ats-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .ats-list li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1.25rem;
+    background: #12141c;
+    border: 1px solid #343848;
+  }
+
+  .ats-list strong {
+    flex: 1 1 100%;
+  }
+
+  .design-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .design-card {
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+    background: #12141c;
+    border: 1px solid #343848;
+  }
+
+  .design-card:hover,
+  .design-card:focus-within {
+    border-color: #c6ff3d;
+  }
+
+  .card-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 0 0 1.5rem;
+    color: #48dcff;
+    font-size: 0.75rem;
+  }
+
+  .motion {
+    color: #ff5aa5;
+  }
+
+  .design-card h3 {
+    margin: 0 0 0.75rem;
+    font-size: 1.35rem;
+  }
+
+  .design-card > p {
+    margin: 0 0 1.5rem;
+    color: #a9adbd;
+    line-height: 1.6;
+  }
+
+  .design-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: auto;
+  }
+
+  .design-links a,
+  .ats-list a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0.5rem 1rem;
+    color: #08090d;
+    background: #c6ff3d;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .design-links a + a {
+    color: #c6ff3d;
+    background: transparent;
+    border: 1px solid #c6ff3d;
+  }
+
+  a:hover,
+  a:focus-visible {
+    background: #f2f4e8;
+    color: #08090d;
+  }
+
+  a:focus-visible {
+    outline: 3px solid #48dcff;
+    outline-offset: 3px;
+  }
+
+  @media (max-width: 900px) {
+    .design-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 640px) {
+    .design-grid,
+    .ats-list {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+  </head>
+  <body>
+    <header>
+      <p>DESIGN_LAB / 28</p>
+      <h1>Choose a resume direction.</h1>
+      <p>
+        28 responsive and accessible designs for one resume.
+        Animated variants respect reduced-motion preferences.
+      </p>
+    </header>
+    <main>
+      <section aria-labelledby="ats-title">
+        <h2 id="ats-title">Applicant tracking system version</h2>
+        <ul class="ats-list">
+          <li>
+            <strong>Applicant tracking system friendly</strong>
+            <a href="./ats.html">ATS HTML</a>
+            <a href="./Denisse_Suarez_CV.pdf">ATS PDF</a>
+          </li>
+        </ul>
+      </section>
+      <section aria-labelledby="designs-title">
+        <h2 id="designs-title">All designs</h2>
+        <ul class="design-grid">
+          
+  <li class="design-card">
+    <p class="card-meta">
+      <span>01 · Original</span>
+      <span class="motion">motion</span>
+    </p>
+    <h3>Console</h3>
+    <p>Dark hacker interface with terminal details and restrained motion.</p>
+    <p class="design-links"><a href="./console.html" aria-label="Console">Console</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>02 · Original</span>
+      <span class="motion">static</span>
+    </p>
+    <h3>Minimal Editorial</h3>
+    <p>Typography-led, quiet and direct, with no decorative motion.</p>
+    <p class="design-links"><a href="./minimal.html" aria-label="Minimal Editorial">Minimal Editorial</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>03 · Original</span>
+      <span class="motion">motion</span>
+    </p>
+    <h3>Bauhaus in Motion</h3>
+    <p>Primary geometry, strong structure and a gently animated composition.</p>
+    <p class="design-links"><a href="./bauhaus.html" aria-label="Bauhaus in Motion">Bauhaus in Motion</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>04 · Original</span>
+      <span class="motion">static</span>
+    </p>
+    <h3>Scandinavian Calm</h3>
+    <p>Warm, spacious and human-centered with a soft static interface.</p>
+    <p class="design-links"><a href="./scandinavian.html" aria-label="Scandinavian Calm">Scandinavian Calm</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>05 · Original</span>
+      <span class="motion">motion</span>
+    </p>
+    <h3>Product Studio</h3>
+    <p>Playful bento layout with interaction and product-design energy.</p>
+    <p class="design-links"><a href="./product-studio.html" aria-label="Product Studio">Product Studio</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>06 · Original</span>
+      <span class="motion">static</span>
+    </p>
+    <h3>Neo-Brutalist</h3>
+    <p>Bold borders, direct hierarchy and unapologetic static contrast.</p>
+    <p class="design-links"><a href="./neo-brutalist.html" aria-label="Neo-Brutalist">Neo-Brutalist</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>07 · Original</span>
+      <span class="motion">motion</span>
+    </p>
+    <h3>Systems Blueprint</h3>
+    <p>Technical grid, architecture language and an animated scanner line.</p>
+    <p class="design-links"><a href="./blueprint.html" aria-label="Systems Blueprint">Systems Blueprint</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>08 · Expanded</span>
+      <span class="motion">motion</span>
+    </p>
+    <h3>Amber CRT Terminal</h3>
+    <p>Retro phosphor monitor with scanlines, glow and a blinking block cursor.</p>
+    <p class="design-links"><a href="./amber-terminal.html" aria-label="Amber CRT Terminal">Amber CRT Terminal</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>09 · Expanded</span>
+      <span class="motion">static</span>
+    </p>
+    <h3>Swiss Grid</h3>
+    <p>International Typographic Style with a strict grid and a single red accent.</p>
+    <p class="design-links"><a href="./swiss-grid.html" aria-label="Swiss Grid">Swiss Grid</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>10 · Expanded</span>
+      <span class="motion">motion</span>
+    </p>
+    <h3>Memphis Playground</h3>
+    <p>80s Memphis shapes, confetti patterns and playful spinning geometry.</p>
+    <p class="design-links"><a href="./memphis.html" aria-label="Memphis Playground">Memphis Playground</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>11 · Expanded</span>
+      <span class="motion">static</span>
+    </p>
+    <h3>Zen Ma</h3>
+    <p>Japanese-inspired negative space, a single red sun and light typography.</p>
+    <p class="design-links"><a href="./zen.html" aria-label="Zen Ma">Zen Ma</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>12 · Expanded</span>
+      <span class="motion">static</span>
+    </p>
+    <h3>Broadsheet</h3>
+    <p>Newspaper editorial layout with serif headlines, drop cap and columns.</p>
+    <p class="design-links"><a href="./broadsheet.html" aria-label="Broadsheet">Broadsheet</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>13 · Expanded</span>
+      <span class="motion">motion</span>
+    </p>
+    <h3>Aurora Glass</h3>
+    <p>Frosted glass panels floating over slowly drifting aurora lights.</p>
+    <p class="design-links"><a href="./aurora-glass.html" aria-label="Aurora Glass">Aurora Glass</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>14 · Expanded</span>
+      <span class="motion">motion</span>
+    </p>
+    <h3>Pixel Arcade</h3>
+    <p>8-bit arcade energy with hard shadows, bouncing logo and press start.</p>
+    <p class="design-links"><a href="./pixel-arcade.html" aria-label="Pixel Arcade">Pixel Arcade</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>15 · Fusion</span>
+      <span class="motion">static</span>
+    </p>
+    <h3>Workbench</h3>
+    <p>Console meets portfolio, with a details sidebar.</p>
+    <p class="design-links"><a href="./workbench.html" aria-label="Workbench">Workbench</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>16 · Fusion</span>
+      <span class="motion">motion</span>
+    </p>
+    <h3>Casebook</h3>
+    <p>Role context in the margin and outcomes on white case cards that slide in.</p>
+    <p class="design-links"><a href="./casebook.html" aria-label="Casebook">Casebook</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>17 · Fusion</span>
+      <span class="motion">static</span>
+    </p>
+    <h3>Editorial Arch</h3>
+    <p>Plum masthead, serif drop cap and a rose details sidebar.</p>
+    <p class="design-links"><a href="./editorial-arch.html" aria-label="Editorial Arch">Editorial Arch</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>18 · Fusion</span>
+      <span class="motion">static</span>
+    </p>
+    <h3>Nordic Sidebar</h3>
+    <p>Sage calm and a soft sidebar with generous rhythm.</p>
+    <p class="design-links"><a href="./nordic-sidebar.html" aria-label="Nordic Sidebar">Nordic Sidebar</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>19 · Fusion</span>
+      <span class="motion">static</span>
+    </p>
+    <h3>Bauhaus Poster</h3>
+    <p>Static poster geometry, yellow profile band and a framed details block.</p>
+    <p class="design-links"><a href="./bauhaus-poster.html" aria-label="Bauhaus Poster">Bauhaus Poster</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>20 · Fusion</span>
+      <span class="motion">static</span>
+    </p>
+    <h3>Evergreen Profile</h3>
+    <p>Deep green masthead and serif warmth.</p>
+    <p class="design-links"><a href="./evergreen.html" aria-label="Evergreen Profile">Evergreen Profile</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>21 · Fusion</span>
+      <span class="motion">motion</span>
+    </p>
+    <h3>Terminal Window</h3>
+    <p>Mint terminal with window chrome, prompts and a cursor that blinks three times.</p>
+    <p class="design-links"><a href="./terminal-window.html" aria-label="Terminal Window">Terminal Window</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>22 · Reference</span>
+      <span class="motion">static</span>
+    </p>
+    <h3>Reference Minimal</h3>
+    <p>One quiet column with emphasis on chronology.</p>
+    <p class="design-links"><a href="./reference-minimal.html" aria-label="Reference Minimal">Reference Minimal</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>23 · Reference</span>
+      <span class="motion">motion</span>
+    </p>
+    <h3>Reference Console</h3>
+    <p>Dark terminal window with traffic-light dots and a cursor that blinks three times.</p>
+    <p class="design-links"><a href="./reference-console.html" aria-label="Reference Console">Reference Console</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>24 · Reference</span>
+      <span class="motion">static</span>
+    </p>
+    <h3>Reference Bauhaus</h3>
+    <p>Primary geometry, a yellow profile band and asymmetric blocks.</p>
+    <p class="design-links"><a href="./reference-bauhaus.html" aria-label="Reference Bauhaus">Reference Bauhaus</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>25 · Reference</span>
+      <span class="motion">static</span>
+    </p>
+    <h3>Reference Nordic</h3>
+    <p>Soft framed details, muted canvas and a calm details sidebar.</p>
+    <p class="design-links"><a href="./reference-nordic.html" aria-label="Reference Nordic">Reference Nordic</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>26 · Reference</span>
+      <span class="motion">motion</span>
+    </p>
+    <h3>Reference Casebook</h3>
+    <p>Each role as a case: context in the margin, decisions and outcomes in the body.</p>
+    <p class="design-links"><a href="./reference-casebook.html" aria-label="Reference Casebook">Reference Casebook</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>27 · Reference</span>
+      <span class="motion">static</span>
+    </p>
+    <h3>Reference Swiss Grid</h3>
+    <p>High contrast, precise alignment, a red top rule and an open right margin.</p>
+    <p class="design-links"><a href="./reference-swiss.html" aria-label="Reference Swiss Grid">Reference Swiss Grid</a></p>
+  </li>
+
+  <li class="design-card">
+    <p class="card-meta">
+      <span>28 · Reference</span>
+      <span class="motion">motion</span>
+    </p>
+    <h3>Reference Editorial</h3>
+    <p>Plum and rose serif lead and a details sidebar.</p>
+    <p class="design-links"><a href="./reference-editorial.html" aria-label="Reference Editorial">Reference Editorial</a></p>
+  </li>
+
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

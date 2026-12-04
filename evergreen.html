@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="en" data-variant="evergreen" data-motion="static">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Evergreen Profile resume for Denisse Suárez, Senior Product Engineer." />
+    <meta name="color-scheme" content="light dark" />
+    <title>Denisse Suárez | Senior Product Engineer</title>
+    <style>
+      
+  
+  
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  h1,
+  h2,
+  h3,
+  p {
+    margin-top: 0;
+  }
+
+  .skip-link {
+    position: fixed;
+    top: 0;
+    left: 1rem;
+    z-index: 10;
+    padding: 0.75rem 1rem;
+    transform: translateY(-120%);
+  }
+
+  .skip-link:focus {
+    transform: translateY(0);
+  }
+
+  a:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  address {
+    font-style: normal;
+  }
+
+  .details {
+    display: contents;
+  }
+
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms;
+      animation-iteration-count: 1;
+      transition-duration: 0.01ms;
+    }
+  }
+
+
+  body {
+    min-width: 320px;
+    padding: clamp(1rem, 3vw, 2.5rem);
+    color: var(--text);
+    background: var(--background);
+    font-family: var(--sans);
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  .skip-link {
+    color: var(--background);
+    background: var(--accent);
+    font-weight: 800;
+  }
+
+  .section-navigation {
+    display: flex;
+    width: min(1160px, 100%);
+    margin: 0 auto 1rem;
+  }
+
+  .section-navigation a {
+    padding: 0.75rem 1rem;
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .section-navigation a:hover {
+    color: var(--accent);
+  }
+
+  .resume {
+    width: min(1160px, 100%);
+    margin: 0 auto;
+    overflow: hidden;
+    background: var(--surface);
+  }
+
+  .resume-header {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 0.4fr);
+    gap: clamp(2rem, 6vw, 6rem);
+    padding: clamp(3rem, 8vw, 7rem);
+  }
+
+  .identity {
+    position: relative;
+    z-index: 2;
+  }
+
+  .identity-mark {
+    position: absolute;
+    top: 2rem;
+    right: 3rem;
+    color: var(--accent);
+    font-size: clamp(4rem, 12vw, 10rem);
+    font-weight: 900;
+    line-height: 0.8;
+  }
+
+  .eyebrow {
+    margin-bottom: 1.25rem;
+    color: var(--accent);
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  h1 {
+    margin-bottom: 1rem;
+    font-size: clamp(3.5rem, 8vw, 7rem);
+    letter-spacing: -0.075em;
+    line-height: 0.88;
+  }
+
+  .headline {
+    margin-bottom: 1.5rem;
+    color: var(--accent);
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+    font-weight: 700;
+  }
+
+  .introduction {
+    max-width: 660px;
+    margin: 0;
+    color: var(--muted);
+    font-size: 1.08rem;
+  }
+
+  .contact {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-self: end;
+    gap: 0.7rem;
+    padding: 1.5rem;
+  }
+
+  .contact a {
+    overflow-wrap: anywhere;
+  }
+
+  .resume-section {
+    padding: clamp(3.5rem, 8vw, 6.5rem);
+  }
+
+  .resume-section > h2 {
+    margin-bottom: clamp(2.5rem, 5vw, 4rem);
+    color: var(--accent);
+    font-size: 0.82rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .summary {
+    display: grid;
+    grid-template-columns: minmax(150px, 0.25fr) minmax(0, 1fr);
+    gap: clamp(2rem, 6vw, 6rem);
+  }
+
+  .summary p {
+    margin: 0;
+    font-size: clamp(1.3rem, 3vw, 2.2rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.3;
+  }
+
+  .timeline {
+    display: grid;
+    gap: clamp(4rem, 8vw, 7rem);
+  }
+
+  .role {
+    display: grid;
+    grid-template-columns: 4rem minmax(0, 1fr);
+    gap: clamp(1.25rem, 4vw, 3rem);
+  }
+
+  .role-marker {
+    display: grid;
+    width: 4rem;
+    height: 4rem;
+    place-items: center;
+    color: var(--surface);
+    background: var(--accent);
+    font-weight: 900;
+  }
+
+  .role-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .role-header h3,
+  .education h3 {
+    margin-bottom: 0.25rem;
+    font-size: clamp(1.35rem, 3vw, 2rem);
+    letter-spacing: -0.035em;
+  }
+
+  .company {
+    margin: 0;
+    color: var(--muted);
+  }
+
+  .dates {
+    flex: none;
+    margin: 0;
+    color: var(--accent);
+    font-size: 0.82rem;
+    font-weight: 800;
+  }
+
+  .achievements {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 2rem;
+    padding: 1.5rem 0 0;
+    margin: 0;
+  }
+
+  .achievements li {
+    padding-left: 0.25rem;
+  }
+
+  .skill-groups {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .skill-group {
+    padding: 1.5rem;
+  }
+
+  .skill-group h3 {
+    margin-bottom: 1rem;
+    color: var(--accent);
+    font-size: 1rem;
+  }
+
+  .skill-group ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  .skill-group li {
+    padding: 0.35rem 0.65rem;
+    font-size: 0.82rem;
+  }
+
+  .education-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+
+  .education-content p {
+    margin: 0;
+    color: var(--muted);
+  }
+
+  .languages ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  .languages li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.25rem;
+  }
+
+  @media (max-width: 760px) {
+    body {
+      padding: 1rem;
+    }
+
+    .section-navigation {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .resume-header {
+      display: block;
+      padding: 5rem 1.5rem 3rem;
+    }
+
+    .identity-mark {
+      top: 2rem;
+      right: 1.5rem;
+      font-size: 4rem;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 16vw, 4.5rem);
+    }
+
+    .contact {
+      margin-top: 2.5rem;
+    }
+
+    .resume-section {
+      padding: 3.75rem 1.5rem;
+    }
+
+    .summary,
+    .role {
+      display: block;
+    }
+
+    .role-marker {
+      width: 3rem;
+      height: 3rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .role-header,
+    .education-content {
+      display: block;
+    }
+
+    .dates {
+      margin-top: 0.75rem;
+    }
+
+    .achievements,
+    .skill-groups,
+    .languages ul {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  
+  @media (min-width: 900px) {
+    .resume {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(16rem, 30%);
+      grid-auto-flow: dense;
+      align-items: start;
+    }
+
+    .resume-header,
+    .summary {
+      grid-column: 1 / -1;
+    }
+
+    .experience,
+    .entrepreneurship {
+      grid-column: 1;
+    }
+
+    .experience .achievements,
+    .entrepreneurship .achievements {
+      grid-template-columns: 1fr;
+    }
+
+    .details {
+      display: block;
+      grid-column: 2;
+      grid-row: span 2;
+      margin: clamp(3.5rem, 6vw, 5rem) clamp(1.5rem, 3vw, 3rem) 3rem 0;
+    }
+
+    .details .resume-section {
+      padding: 1.5rem;
+    }
+
+    .details .resume-section > h2 {
+      margin-bottom: 1.25rem;
+    }
+
+    .details .skill-groups,
+    .details .languages ul {
+      grid-template-columns: 1fr;
+    }
+
+    .details .skill-group,
+    .details .languages li {
+      padding: 0 0 1rem;
+    }
+
+    .details .education-content {
+      display: block;
+    }
+
+    .details .education h3 {
+      font-size: 1.15rem;
+    }
+  }
+
+  
+  .identity-mark {
+    display: none;
+  }
+
+  .resume-header {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .identity {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 2rem;
+    align-items: start;
+  }
+
+  .identity > * {
+    grid-column: 1;
+  }
+  .contact {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-self: start;
+    gap: 0.5rem 1.5rem;
+    padding: 0;
+  }
+
+  @media (max-width: 760px) {
+    .identity {
+      display: block;
+    }  }
+
+
+  :root {
+    color-scheme: light;
+    --background: #eee8df;
+    --surface: #fcfaf6;
+    --panel: #e8eee7;
+    --hero: #14332c;
+    --text: #25332e;
+    --muted: #4a5e55;
+    --accent: #14332c;
+    --peach: #f0bf9d;
+    --line: #a7b6ac;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+
+  .resume-header {
+    color: #f6f1ea;
+    background: var(--hero);
+  }
+
+  .eyebrow {
+    color: var(--peach);
+  }
+
+  h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    letter-spacing: -0.03em;
+  }
+
+  .headline {
+    color: #ffffff;
+  }
+
+  .introduction {
+    color: #d3e6dc;
+  }
+  .contact a {
+    text-decoration-color: var(--peach);
+  }
+
+  .summary p {
+    font-family: var(--serif);
+    font-size: clamp(1.15rem, 2vw, 1.55rem);
+    font-weight: 400;
+  }
+
+  .resume-section > h2 {
+    color: var(--muted);
+  }
+
+
+
+  .role-header h3 {
+    font-family: var(--serif);
+    font-weight: 400;
+  }
+
+  .role-marker {
+    color: var(--peach);
+    border-radius: 50%;
+  }
+
+  .dates {
+    color: var(--muted);
+  }
+
+  .achievements li::marker {
+    color: #b86f45;
+  }
+
+  .details {
+    background: var(--panel);
+    border-radius: 1rem;
+  }
+
+  .skill-group li {
+    background: var(--surface);
+    border-radius: 999px;
+  }
+
+  .languages li {
+    background: var(--surface);
+    border-radius: 1rem;
+  }
+
+    </style>
+  </head>
+  <body>
+    
+  <a class="skip-link" href="#professional-experience">Skip to professional experience</a>
+  
+  <nav class="section-navigation" aria-label="Resume sections">
+    <a href="#professional-summary">Profile</a>
+    <a href="#professional-experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+  </nav>
+
+  <main id="resume" class="resume">
+    
+  
+  <header class="resume-header">
+    <div class="identity-mark" aria-hidden="true">DS</div>
+    <div class="identity">
+      
+            <p class="eyebrow">Full-Stack · System Design · Cloud · Security</p>
+            <h1>Denisse Suárez</h1>
+            <p class="headline">Senior Product Engineer</p>
+          
+      <p class="introduction">I turn complex product and platform challenges into reliable, accessible experiences, combining hands-on engineering with automation, architecture and measurable delivery.</p>
+    </div>
+    
+  <address class="contact" aria-label="Contact information">
+    <span>Barcelona, Spain</span>
+    
+    
+  <a
+    href="mailto:den.sua.j@gmail.com"
+    aria-label="Email Denisse Suárez"
+    
+  >
+    den.sua.j@gmail.com
+  </a>
+
+  <a
+    href="https://github.com/Dsuarezj"
+    aria-label="Denisse Suárez on GitHub"
+    rel="noreferrer"
+  >
+    github.com/Dsuarezj
+  </a>
+
+  <a
+    href="https://www.linkedin.com/in/denisse-suarez/"
+    aria-label="Denisse Suárez on LinkedIn"
+    rel="noreferrer"
+  >
+    linkedin.com/in/denisse-suarez
+  </a>
+
+  </address>
+
+  </header>
+
+  
+  <section
+    id="professional-summary"
+    class="resume-section summary"
+    aria-labelledby="professional-summary-title"
+  >
+    <h2 id="professional-summary-title">Professional Summary</h2>
+    <p>Product Engineer with over 10 years of experience across frontend and backend development, designing secure, scalable web applications that are reliable and easy to use. I lead technical decisions from proof of concept to production, choose the architecture that fits the context, and build automation without compromising quality. I use AI efficiently to amplify my skills, pick the right tools for the job, and bring in innovation where it actually pays off. I work with relational and non-relational databases, and I set the good practices and ways of working that make a team a high-performance one.</p>
+  </section>
+
+  
+  <section
+    id="professional-experience"
+    class="resume-section experience"
+    aria-labelledby="professional-experience-title"
+  >
+    <h2 id="professional-experience-title">Professional Experience</h2>
+    <div class="timeline">
+      
+  <article class="role">
+    <div class="role-marker" aria-hidden="true">01</div>
+    <div class="role-content">
+      <header class="role-header">
+        <div>
+          <h3>Product Engineer</h3>
+          <p class="company">Porsche Digital · Barcelona, Spain</p>
+        </div>
+        <p class="dates">
+          <time datetime="2022-08">Aug 2022</time><span aria-hidden="true">–</span><span class="sr-only"> to </span><time datetime="2026-12-04">Present</time>
+        </p>
+      </header>
+      <ul class="achievements">
+        <li>Delivered Porsche’s Digital Journey Builder, a content platform serving 85 markets and 14 languages, while maintaining 100% live operations throughout a migration of more than 20,000 website pages from Sitecore to Storyblok.</li><li>Took the subscription platform from proof of concept to production in Germany, its largest market, cutting operating time by more than 80% (Java, microservices, DynamoDB).</li><li>Transformed the experience for content editors by automating and optimizing multi-market page launches, enabling them to publish without technical intervention.</li><li>Helped complete the migration in 8 months versus an expected 11 months, 27% faster, by building AI-assisted migration tools, reusable automation and production-safe workflows.</li><li>Achieved 99.9% migration quality and reduced migration testing from 40 hours to 2 hours through automated content and visual comparison.</li><li>Optimized image-rich pages with Incremental Static Regeneration (ISR) and modern rendering techniques, reducing page delivery from seconds to milliseconds.</li><li>Built an end-to-end Sitecore-to-Storyblok migration platform and TypeScript tooling covering transformation, assets, localization, publishing, validation and reporting.</li><li>Delivered production Astro, React and Node.js experiences, Storyblok schemas and migration strategies, including accessible content and media modules used across global markets.</li><li>Served as a security champion and contributed architecture decisions for compliant China-market delivery, secure backend integrations, CDN (content delivery network) behavior and abuse protection.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="role">
+    <div class="role-marker" aria-hidden="true">02</div>
+    <div class="role-content">
+      <header class="role-header">
+        <div>
+          <h3>Senior Software Developer</h3>
+          <p class="company">Thoughtworks · Barcelona, Spain &amp; Quito, Ecuador</p>
+        </div>
+        <p class="dates">
+          <time datetime="2016-08">Aug 2016</time><span aria-hidden="true">–</span><span class="sr-only"> to </span><time datetime="2022-07">Jul 2022</time>
+        </p>
+      </header>
+      <ul class="achievements">
+        <li>Used A/B tests on a leading European automotive marketplace to improve user conversion and satisfaction, partnering across product, design and engineering.</li><li>Made architecture decisions and refactored the marketplace for reuse across new markets, reducing time to market and increasing development speed by 300%.</li><li>Led integration of a new authentication solution across a mobile application and dependent services for a South American airline serving more than 1 million users, contributing to a 70% reduction in negative app-store reviews. The services were built as microservices running in Docker.</li><li>Built an automated testing system for an asynchronous fintech platform, reducing reported defects by 80% and increasing confidence in production releases. The platform ran as microservices in Docker and Kubernetes.</li><li>Worked across React, Vue, TypeScript, Java, Kotlin and Scala, applying TDD, CI/CD, clean code, domain-driven design and evolutionary architecture, and worked with PostgreSQL in every project.</li><li>Created and led Prototype.lab(), an internal program connecting available consultants with entrepreneurs and artists to validate ideas through rapid, user-centered prototypes.</li>
+      </ul>
+    </div>
+  </article>
+
+    </div>
+  </section>
+
+  
+  <section class="resume-section entrepreneurship" aria-labelledby="entrepreneurship-title">
+    <h2 id="entrepreneurship-title">Entrepreneurial Experience</h2>
+    
+  <article class="role">
+    <div class="role-marker" aria-hidden="true">01</div>
+    <div class="role-content">
+      <header class="role-header">
+        <div>
+          <h3>Founder &amp; Product Owner</h3>
+          <p class="company">Mi Bus UIO · Quito, Ecuador</p>
+        </div>
+        <p class="dates">
+          <time datetime="2015">2015</time><span aria-hidden="true">–</span><span class="sr-only"> to </span><time datetime="2016">2016</time>
+        </p>
+      </header>
+      <ul class="achievements">
+        <li>Defined product strategy and led delivery of a public-transport trip-planning platform for Quito, including a prototype for collecting and displaying real-time bus data.</li><li>Coordinated more than 500 community volunteers to map public bus routes using a purpose-built application.</li><li>Earned first place in both the 2015 Quito App Challenge and the 2015 Innova Quito Social Innovation competition.</li>
+      </ul>
+    </div>
+  </article>
+
+  </section>
+
+  <div class="details">
+    
+  <section id="skills" class="resume-section skills" aria-labelledby="skills-title">
+    <h2 id="skills-title">Core Skills</h2>
+    <div class="skill-groups">
+      
+            <section class="skill-group" aria-labelledby="skill-languages">
+              <h3 id="skill-languages">
+                Languages
+              </h3>
+              <ul>
+                <li>TypeScript</li><li>JavaScript</li><li>Java</li><li>Kotlin</li><li>Scala</li>
+              </ul>
+            </section>
+          
+            <section class="skill-group" aria-labelledby="skill-data">
+              <h3 id="skill-data">
+                Data
+              </h3>
+              <ul>
+                <li>PostgreSQL</li><li>DynamoDB</li><li>SQL</li>
+              </ul>
+            </section>
+          
+            <section class="skill-group" aria-labelledby="skill-frameworks-and-cms">
+              <h3 id="skill-frameworks-and-cms">
+                Frameworks &amp; CMS
+              </h3>
+              <ul>
+                <li>React</li><li>Astro</li><li>Spring Boot</li><li>Node.js</li><li>Storyblok</li><li>Sitecore</li>
+              </ul>
+            </section>
+          
+            <section class="skill-group" aria-labelledby="skill-architecture-and-cloud">
+              <h3 id="skill-architecture-and-cloud">
+                Architecture &amp; cloud
+              </h3>
+              <ul>
+                <li>System design</li><li>Microservices</li><li>Distributed systems</li><li>Docker</li><li>Kubernetes</li><li>AWS</li><li>Vercel</li><li>CDN</li><li>REST APIs</li><li>Domain-driven design</li><li>Application security</li>
+              </ul>
+            </section>
+          
+            <section class="skill-group" aria-labelledby="skill-quality-and-delivery">
+              <h3 id="skill-quality-and-delivery">
+                Quality &amp; delivery
+              </h3>
+              <ul>
+                <li>Playwright</li><li>Vitest</li><li>JUnit</li><li>TDD</li><li>CI/CD</li><li>Visual regression testing</li><li>Observability</li><li>Refactoring</li>
+              </ul>
+            </section>
+          
+    </div>
+  </section>
+
+    
+  <section id="education" class="resume-section education" aria-labelledby="education-title">
+    <h2 id="education-title">Education</h2>
+    <div class="education-content">
+      <div>
+        <h3>Electronics and Control Engineering</h3>
+        <p>Escuela Politécnica Nacional · Quito, Ecuador</p>
+      </div>
+      <time datetime="2016">2016</time>
+    </div>
+  </section>
+
+    
+  <section class="resume-section languages" aria-labelledby="languages-title">
+    <h2 id="languages-title">Languages</h2>
+    <ul>
+      <li><strong>Spanish</strong><span>Native</span></li><li><strong>English</strong><span>Professional proficiency</span></li>
+    </ul>
+  </section>
+
+  </div>
+
+  </main>
+
+    
+  </body>
+</html>
