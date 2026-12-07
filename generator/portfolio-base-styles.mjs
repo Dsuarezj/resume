@@ -131,7 +131,7 @@ export const portfolioBaseStyles = `
 
   .summary p {
     margin: 0;
-    font-size: clamp(1.3rem, 3vw, 2.2rem);
+    font-size: clamp(1.15rem, 2.2vw, 1.7rem);
     font-weight: 700;
     letter-spacing: -0.03em;
     line-height: 1.3;

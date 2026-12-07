@@ -277,7 +277,7 @@ export const modernStyles = `
   .summary p {
     max-width: 820px;
     margin: 0;
-    font-size: clamp(1.35rem, 3vw, 2.3rem);
+    font-size: clamp(1.15rem, 2.2vw, 1.7rem);
     font-weight: 700;
     letter-spacing: -0.035em;
     line-height: 1.25;
@@ -514,7 +514,7 @@ export const modernStyles = `
     }
 
     .summary p {
-      font-size: 1.35rem;
+      font-size: 1.15rem;
       line-height: 1.4;
     }
 
