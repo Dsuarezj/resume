@@ -25,19 +25,36 @@
       }
     ]
   },
-  "summary": "Product engineer with 10+ years building secure, scalable products across frontend and backend. I own problems from the first proof of concept to production: working out what users need and shipping while product and technology stay unclear. I find the right problem with design thinking and choose the architecture that fits the context, not the trend. I anchor the team’s technical decisions. I automate repetitive work so quality keeps up with speed. I use AI where it pays off, and work with relational and non-relational databases. I have worked with distributed teams across Europe and America. A team’s health is the product’s health, so I shape practices that make a team high-performing and work well with the rest of the ecosystem.",
+  "summary": "Product engineer with 10+ years building secure, scalable products across frontend and backend, working with relational and non-relational databases. I help teams understand the problem, choose the architecture that fits the context, and ship from proof of concept to production. I anchor the team’s technical decisions and automate repetitive work so quality keeps up with speed. I use AI efficiently as an enabler of my potential, to achieve better results that remain sustainable over time. I have worked with distributed teams across Europe and America, and I shape practices that make a team high-performing.",
   "skills": [
     {
       "category": "Languages",
-      "items": ["TypeScript", "JavaScript", "Java", "Kotlin", "Scala"]
+      "items": [
+        "TypeScript",
+        "JavaScript",
+        "Java",
+        "Kotlin",
+        "Scala"
+      ]
     },
     {
       "category": "Data",
-      "items": ["PostgreSQL", "DynamoDB", "SQL"]
+      "items": [
+        "PostgreSQL",
+        "DynamoDB",
+        "SQL"
+      ]
     },
     {
       "category": "Frameworks & CMS",
-      "items": ["React", "Astro", "Spring Boot", "Node.js", "Storyblok", "Sitecore"]
+      "items": [
+        "React",
+        "Astro",
+        "Spring Boot",
+        "Node.js",
+        "Storyblok",
+        "Sitecore"
+      ]
     },
     {
       "category": "Architecture & cloud",
@@ -52,7 +69,9 @@
         "CDN",
         "REST APIs",
         "Domain-driven design",
-        "Application security"
+        "Application security",
+        "OAuth 2.0",
+        "OpenID Connect"
       ]
     },
     {
@@ -71,7 +90,7 @@
   ],
   "experience": [
     {
-      "role": "Senior Full-Stack Engineer",
+      "role": "Senior Product Engineer",
       "company": "Porsche Digital",
       "location": "Barcelona, Spain",
       "startDate": "2022-08",
@@ -93,9 +112,9 @@
       "achievements": [
         "Ran A/B tests with product and design on a leading European automotive marketplace, improving conversion.",
         "Made the architecture decisions and refactored the marketplace into reusable pieces for new markets, cutting the time to open a new market from two sprints to one afternoon.",
-        "Led the integration of a new authentication solution across the mobile app and its microservices, running in Docker, for a South American airline with more than 1 million unique users a month. Negative app-store reviews dropped by 70%.",
+        "Implemented OAuth 2.0 and OpenID Connect authentication across the mobile app and its Docker microservices for a South American airline with more than 1 million unique users a month. Negative app-store reviews dropped by 70%.",
         "Built an automated testing system for an asynchronous fintech platform running as microservices on Docker and Kubernetes. Before it, 8 out of 10 deploys introduced bugs in production; afterwards, errors were caught in the pipeline and the team could release to production with confidence.",
-        "Worked across React, Vue, TypeScript, Java, Kotlin and Scala, with PostgreSQL in every project, using TDD, CI/CD, clean code, domain-driven design and evolutionary architecture.",
+        "Worked across React, Vue, TypeScript, Java, Kotlin and Scala, choosing relational or non-relational databases and the architecture each problem needed, with TDD, CI/CD, clean code, domain-driven design and evolutionary architecture.",
         "Created and led Prototype.lab(), an internal program that paired available consultants with entrepreneurs and artists, guiding the team through the architecture and implementation of fast, user-centered prototypes."
       ]
     }

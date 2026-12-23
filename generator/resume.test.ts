@@ -117,7 +117,8 @@ describe("resume document", () => {
       const referenceDocument = buildResumeDocument(resumeContent, design.id);
 
       expect(referenceDocument).toContain(`data-theme="${design.id.replace("reference-", "")}"`);
-      expect(referenceDocument).toContain("Aug 2022</time> to <time");
+      expect(referenceDocument).toContain("Senior Product Engineer, Porsche Digital");
+      expect(referenceDocument).toContain("Aug 2022 to Present");
       expect(referenceDocument).toContain("Spanish (native)");
       expect(referenceDocument).toContain("TypeScript, JavaScript, Java, Kotlin, Scala");
       expect(referenceDocument).toContain("Mi Bus UIO");
