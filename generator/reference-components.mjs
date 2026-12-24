@@ -41,11 +41,8 @@ const renderMasthead = ({ identity, contact }) => `
 const renderRole = (role) => `
   <article class="role">
     <header class="role-header">
-      <h3>${escapeHtml(role.company)} <span class="role-title">${escapeHtml(role.role)}</span></h3>
-      <p class="role-meta">
-        <span class="dates">${renderDate(role.startDate)} to ${renderDate(role.endDate)}</span>
-        <span class="location">${escapeHtml(role.location)}</span>
-      </p>
+      <h3>${escapeHtml(role.role)}, ${escapeHtml(role.company)}</h3>
+      <p class="role-meta">${escapeHtml(role.location)} · ${renderDate(role.startDate)} to ${renderDate(role.endDate)}</p>
     </header>
     ${renderList(role.achievements.map(escapeHtml), "achievements")}
   </article>

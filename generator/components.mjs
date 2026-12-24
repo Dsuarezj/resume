@@ -15,7 +15,7 @@ const createId = (value) =>
 
 export const renderDate = (dateValue) => {
   if (dateValue === "Present") {
-    return `<time datetime="${new Date().toISOString().slice(0, 10)}">Present</time>`;
+    return "Present";
   }
 
   const displayDate = /^\d{4}-\d{2}$/.test(dateValue)
@@ -26,7 +26,7 @@ export const renderDate = (dateValue) => {
       }).format(new Date(`${dateValue}-01T00:00:00Z`))
     : dateValue;
 
-  return `<time datetime="${escapeHtml(dateValue)}">${escapeHtml(displayDate)}</time>`;
+  return escapeHtml(displayDate);
 };
 
 export const contactLinkLabels = {
@@ -133,12 +133,9 @@ const renderRole = (role) => `
     <div class="role-content">
       <header class="role-header">
         <div>
-          <h3>${escapeHtml(role.role)}</h3>
-          <p class="company">${escapeHtml(role.company)} · ${escapeHtml(role.location)}</p>
+          <h3>${escapeHtml(role.role)}, ${escapeHtml(role.company)}</h3>
+          <p class="company">${escapeHtml(role.location)} · ${renderDate(role.startDate)} to ${renderDate(role.endDate)}</p>
         </div>
-        <p class="dates">
-          ${renderDate(role.startDate)}<span aria-hidden="true">–</span><span class="sr-only"> to </span>${renderDate(role.endDate)}
-        </p>
       </header>
       <ul class="achievements">
         ${role.achievements.map((achievement) => `<li>${escapeHtml(achievement)}</li>`).join("")}
