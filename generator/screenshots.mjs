@@ -10,8 +10,8 @@ const screenshotsDirectory = resolve(siteDirectory, "screenshots", "mobile");
 const mobileViewport = { width: 390, height: 844 };
 
 const pagesToCapture = [
-  { id: "ats", name: "ATS", outputFile: "ats.html" },
-  ...resumeDesigns.map(({ id, name, outputFile }) => ({ id, name, outputFile }))
+  { id: "ats", name: "ATS", outputFile: "ats/html.html" },
+  ...resumeDesigns.map(({ id, name, outputFile }) => ({ id, name, outputFile: `designs/${outputFile}` }))
 ];
 
 const measureHorizontalOverflow = (page) =>

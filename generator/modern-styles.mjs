@@ -283,7 +283,7 @@ export const modernStyles = `
     line-height: 1.25;
   }
 
-  .summary p::first-line {
+  .summary p:first-child::first-line {
     color: var(--cyan);
   }
 

@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en" data-variant="ats" data-motion="static">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Applicant tracking system friendly resume for Denisse Suárez, Senior Product Engineer." />
+    <meta name="color-scheme" content="light dark" />
+    <title>Denisse Suárez | Senior Product Engineer</title>
+    <style>
+
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  h1,
+  h2,
+  h3,
+  p {
+    margin-top: 0;
+  }
+
+  .skip-link {
+    position: fixed;
+    top: 0;
+    left: 1rem;
+    z-index: 10;
+    padding: 0.75rem 1rem;
+    transform: translateY(-120%);
+  }
+
+  .skip-link:focus {
+    transform: translateY(0);
+  }
+
+  a:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  address {
+    font-style: normal;
+  }
+
+  .details {
+    display: contents;
+  }
+
+  .summary p + p {
+    margin-top: 0.85em;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms;
+      animation-iteration-count: 1;
+      transition-duration: 0.01ms;
+    }
+  }
+
+
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+
+  :root {
+    --ink: #171717;
+    --muted: #535353;
+    --accent: #174f7a;
+    --rule: #c9c9c9;
+  }
+
+  body {
+    color: var(--ink);
+    background: #ffffff;
+    font-size: 9.6pt;
+    line-height: 1.32;
+  }
+
+  .skip-link,
+  .section-navigation {
+    display: none;
+  }
+
+  .resume {
+    width: 100%;
+  }
+
+  .resume-header {
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent);
+  }
+
+  h1 {
+    margin: 0 0 2px;
+    font-size: 23pt;
+    letter-spacing: -0.4px;
+  }
+
+  .headline {
+    margin: 0;
+    color: var(--accent);
+    font-size: 12.5pt;
+    font-weight: 700;
+  }
+
+  .contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.45rem;
+    margin-top: 5px;
+    color: var(--muted);
+  }
+
+  .contact > *:not(:last-child)::after {
+    margin-left: 0.45rem;
+    content: "·";
+  }
+
+  .contact a {
+    text-decoration: none;
+  }
+
+  .resume-section {
+    margin-top: 12px;
+  }
+
+  .resume-section > h2 {
+    margin: 0 0 6px;
+    color: var(--accent);
+    font-size: 10.5pt;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+  }
+
+  .summary p {
+    margin: 0;
+    font-size: 10pt;
+  }
+
+  .skill-groups {
+    display: grid;
+    gap: 3px;
+  }
+
+  .skill-group {
+    display: grid;
+    grid-template-columns: 165px minmax(0, 1fr);
+  }
+
+  .skill-group h3 {
+    margin: 0;
+    font-size: 9.6pt;
+  }
+
+  .skill-group ul {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  .skill-group li:not(:last-child)::after {
+    content: ",\00a0";
+  }
+
+  .role {
+    break-inside: avoid;
+    margin-bottom: 13px;
+  }
+
+  .role-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 4px;
+  }
+
+  .role-header h3,
+  .education h3 {
+    margin: 0;
+    font-size: 11.2pt;
+  }
+
+  .company {
+    margin: 1px 0 0;
+    color: var(--muted);
+    font-weight: 700;
+  }
+
+  .dates {
+    flex: none;
+    margin: 0;
+    color: var(--muted);
+    font-size: 9.2pt;
+    font-weight: 700;
+  }
+
+  .achievements {
+    padding: 0;
+    margin: 4px 0 0 17px;
+  }
+
+  .achievements li {
+    margin-bottom: 3px;
+    padding-left: 2px;
+  }
+
+  .entrepreneurship {
+    break-before: page;
+  }
+
+  .entrepreneurship .role {
+    display: block;
+  }
+
+  .education-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .education-content p {
+    margin: 1px 0 0;
+  }
+
+  .education-content > time {
+    color: var(--muted);
+    font-weight: 700;
+  }
+
+  .languages ul {
+    display: flex;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  .languages li {
+    display: flex;
+    gap: 0.3rem;
+  }
+
+  .languages li span::before {
+    content: "(";
+  }
+
+  .languages li span::after {
+    content: ")";
+  }
+
+  @media screen {
+    body {
+      max-width: 210mm;
+      min-height: 297mm;
+      padding: 15mm;
+      margin: 0 auto;
+    }
+  }
+
+  @media print {
+    body {
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+  }
+
+    </style>
+  </head>
+  <body>
+
+  <a class="skip-link" href="#professional-experience">Skip to professional experience</a>
+
+  <main id="resume" class="resume">
+
+
+  <header class="resume-header">
+
+    <div class="identity">
+
+            <h1>Denisse Suárez</h1>
+            <p class="headline">
+              Senior Product Engineer | Full-Stack · System Design · Cloud · Security
+            </p>
+
+
+    </div>
+
+  <address class="contact" aria-label="Contact information">
+    <span>Barcelona, Spain</span>
+
+
+  <a
+    href="mailto:den.sua.j@gmail.com"
+    aria-label="Email Denisse Suárez"
+
+  >
+    den.sua.j@gmail.com
+  </a>
+
+  <a
+    href="https://github.com/Dsuarezj"
+    aria-label="Denisse Suárez on GitHub"
+    rel="noreferrer"
+  >
+    github.com/Dsuarezj
+  </a>
+
+  <a
+    href="https://www.linkedin.com/in/denisse-suarez/"
+    aria-label="Denisse Suárez on LinkedIn"
+    rel="noreferrer"
+  >
+    linkedin.com/in/denisse-suarez
+  </a>
+
+  </address>
+
+  </header>
+
+
+  <section
+    id="professional-summary"
+    class="resume-section summary"
+    aria-labelledby="professional-summary-title"
+  >
+    <h2 id="professional-summary-title">Professional Summary</h2>
+    <div><p>I bring over a decade of experience building products with distributed teams across Europe and the Americas.</p><p>My experience ranges from building accessible interfaces to designing distributed systems, working with synchronous and event-driven architectures, cloud infrastructure and relational and non-relational databases.</p><p>I guide technical decisions, mentor engineers and build tools that help teams work more effectively. I use AI and coding agents to explore alternatives, challenge assumptions and accelerate delivery while maintaining engineering quality.</p></div>
+  </section>
+
+
+  <section
+    id="professional-experience"
+    class="resume-section experience"
+    aria-labelledby="professional-experience-title"
+  >
+    <h2 id="professional-experience-title">Professional Experience</h2>
+    <div class="timeline">
+
+  <article class="role">
+    <div class="role-content">
+      <header class="role-header">
+        <div>
+          <h3>Senior Product Engineer, Porsche Digital</h3>
+          <p class="company">Barcelona, Spain · Aug 2022 to Present</p>
+        </div>
+      </header>
+      <ul class="achievements">
+        <li>Designed and built Porsche’s Digital Journey Builder, a content platform serving 85 markets and 14 languages. I built accessibility into reusable Astro.js and React components and connected them to Node.js services and Storyblok schemas so editors can publish pages independently.</li><li>Defined the strategy for migrating more than 20,000 pages from Sitecore to Storyblok without interrupting the live website. Used a local AI model to deduplicate multilingual content and built TypeScript tools to automate content and visual validation during dry runs. As a result, 99.9% of pages went live without errors or manual intervention from the development team. Testing time dropped from 40 hours to 2, and the migration was completed in 8 months instead of 11.</li><li>Shaped the caching strategy for image-heavy pages. Introducing Incremental Static Regeneration (ISR) and tuning the CDN (content delivery network) cut delivery times from seconds to milliseconds. Built and optimized CI/CD pipelines to make deployments safer and more efficient.</li><li>As security champion, I work with engineers and QA to address security from feature design through release. I coordinate penetration testing, guide decisions on secure backend integrations, abuse prevention and compliance in China, and organize Capture the Flag sessions for teams across the office.</li><li>Took Porsche’s subscription platform from proof of concept to production in Germany, its largest market. Helped stabilize and automate payment processing, notifications and reconciliation, reducing manual operational work by over 80%. Worked on Java microservices using multithreading to coordinate identity verification, customer activation, vehicle availability and contract creation. Contributed to the migration from DynamoDB to MySQL to support future product growth.</li><li>As a people lead, I mentor engineers, support their professional growth and help them make technical decisions. I turn lessons from our projects into practical guides that help the team work more independently.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="role">
+    <div class="role-content">
+      <header class="role-header">
+        <div>
+          <h3>Senior Full-Stack Engineer, Thoughtworks</h3>
+          <p class="company">Barcelona, Spain &amp; Quito, Ecuador · Aug 2016 to Jul 2022</p>
+        </div>
+      </header>
+      <ul class="achievements">
+        <li>Reworked the architecture of a leading European automotive marketplace so teams could reuse components across markets. Launching in a new market went from two sprints to one afternoon. Partnered with product and design on A/B tests that improved conversion.</li><li>At a bank, eight out of ten deployments introduced production bugs. Built an automated testing system for its distributed platform on Docker and Kubernetes so the delivery pipeline could catch failures before release. Once it was running, I moved into backend development, adding features to existing event-driven microservices using Apache Kafka.</li><li>Implemented OAuth 2.0 and OpenID Connect authentication across a South American airline’s mobile app and backend microservices, serving over one million unique users a month. Negative app-store reviews dropped by 70%.</li><li>Worked across React, Vue, TypeScript, Java, Kotlin and Scala, using test-driven development, continuous delivery and domain-driven design to evolve systems as business needs changed.</li><li>Created and led Prototype.lab(), an internal program connecting consultants with entrepreneurs and artists. Guided teams from product discovery through architecture and implementation to turn early ideas into working prototypes.</li>
+      </ul>
+    </div>
+  </article>
+
+    </div>
+  </section>
+
+
+  <section class="resume-section entrepreneurship" aria-labelledby="entrepreneurship-title">
+    <h2 id="entrepreneurship-title">Entrepreneurial Experience</h2>
+
+  <article class="role">
+    <div class="role-content">
+      <header class="role-header">
+        <div>
+          <h3>Founder &amp; Product Owner, Mi Bus UIO</h3>
+          <p class="company">Quito, Ecuador · 2015 to 2016</p>
+        </div>
+      </header>
+      <ul class="achievements">
+        <li>Defined the product and led delivery of a trip-planning platform for Quito’s public transport, including a prototype that collected and displayed real-time bus data.</li><li>Coordinated more than 500 community volunteers who mapped the city’s bus routes with an app built for the job.</li><li>Won first place in both the 2015 Quito App Challenge and the 2015 Innova Quito Social Innovation competition.</li>
+      </ul>
+    </div>
+  </article>
+
+  </section>
+
+  <div class="details">
+
+  <section id="skills" class="resume-section skills" aria-labelledby="skills-title">
+    <h2 id="skills-title">Core Skills</h2>
+    <div class="skill-groups">
+
+            <section class="skill-group" aria-labelledby="skill-programming-languages">
+              <h3 id="skill-programming-languages">
+                Programming Languages
+              </h3>
+              <ul>
+                <li>TypeScript</li><li>JavaScript</li><li>Java</li><li>Kotlin</li><li>Scala</li>
+              </ul>
+            </section>
+
+            <section class="skill-group" aria-labelledby="skill-frontend-and-cms">
+              <h3 id="skill-frontend-and-cms">
+                Frontend &amp; CMS
+              </h3>
+              <ul>
+                <li>React</li><li>Astro.js</li><li>Vue</li><li>Storyblok</li><li>Sitecore</li><li>Web Accessibility</li>
+              </ul>
+            </section>
+
+            <section class="skill-group" aria-labelledby="skill-backend">
+              <h3 id="skill-backend">
+                Backend
+              </h3>
+              <ul>
+                <li>Node.js</li><li>Spring Boot</li><li>REST APIs</li><li>Apache Kafka</li><li>Multithreading</li>
+              </ul>
+            </section>
+
+            <section class="skill-group" aria-labelledby="skill-databases">
+              <h3 id="skill-databases">
+                Databases
+              </h3>
+              <ul>
+                <li>PostgreSQL</li><li>MySQL</li><li>DynamoDB</li><li>SQL</li>
+              </ul>
+            </section>
+
+            <section class="skill-group" aria-labelledby="skill-architecture">
+              <h3 id="skill-architecture">
+                Architecture
+              </h3>
+              <ul>
+                <li>System Design</li><li>Distributed Systems</li><li>Microservices</li><li>Event-Driven Architecture</li><li>Domain-Driven Design</li>
+              </ul>
+            </section>
+
+            <section class="skill-group" aria-labelledby="skill-cloud-and-infrastructure">
+              <h3 id="skill-cloud-and-infrastructure">
+                Cloud &amp; Infrastructure
+              </h3>
+              <ul>
+                <li>AWS</li><li>Docker</li><li>Kubernetes</li><li>Vercel</li><li>CDN</li><li>CI/CD</li>
+              </ul>
+            </section>
+
+            <section class="skill-group" aria-labelledby="skill-security">
+              <h3 id="skill-security">
+                Security
+              </h3>
+              <ul>
+                <li>Application Security</li><li>Secure by Design</li><li>OAuth 2.0</li><li>OpenID Connect</li>
+              </ul>
+            </section>
+
+            <section class="skill-group" aria-labelledby="skill-quality-and-delivery">
+              <h3 id="skill-quality-and-delivery">
+                Quality &amp; Delivery
+              </h3>
+              <ul>
+                <li>TDD</li><li>Playwright</li><li>Vitest</li><li>JUnit</li><li>Visual Regression Testing</li><li>Observability</li><li>Refactoring</li>
+              </ul>
+            </section>
+
+            <section class="skill-group" aria-labelledby="skill-ai-assisted-engineering">
+              <h3 id="skill-ai-assisted-engineering">
+                AI-Assisted Engineering
+              </h3>
+              <ul>
+                <li>Coding Agents</li><li>Local Models</li><li>Multilingual Content Deduplication</li>
+              </ul>
+            </section>
+
+    </div>
+  </section>
+
+
+  <section id="education" class="resume-section education" aria-labelledby="education-title">
+    <h2 id="education-title">Education</h2>
+    <div class="education-content">
+      <div>
+        <h3>Electronics and Control Engineering</h3>
+        <p>Escuela Politécnica Nacional · Quito, Ecuador</p>
+      </div>
+      2016
+    </div>
+  </section>
+
+
+  <section class="resume-section languages" aria-labelledby="languages-title">
+    <h2 id="languages-title">Languages</h2>
+    <ul>
+      <li><strong>Spanish</strong><span>Native</span></li><li><strong>English</strong><span>Professional proficiency</span></li>
+    </ul>
+  </section>
+
+  </div>
+
+  </main>
+
+
+  </body>
+</html>

@@ -1,4 +1,4 @@
-import { contactLinkLabels, escapeHtml, renderDate } from "./components.mjs";
+import { contactLinkLabels, escapeHtml, renderDate, renderSummaryParagraphs } from "./components.mjs";
 
 const shortLinkLabels = {
   github: "GitHub",
@@ -86,7 +86,7 @@ export const renderReferenceBody = (content, theme) => {
   <a class="skip" href="#main-content">Skip to experience</a>
   <div class="cv" data-theme="${theme}" lang="en">
     ${renderMasthead(content)}
-    <div class="profile"><p class="summary">${escapeHtml(content.summary)}</p></div>
+    <div class="profile"><div class="summary">${renderSummaryParagraphs(content.summary)}</div></div>
     <main id="main-content" tabindex="-1">
       ${renderSection("experience", "Experience", roles.map(renderRole).join(""))}
       ${renderDetails(content)}

@@ -614,7 +614,7 @@ export const broadsheetStyles = `
     font-weight: 400;
   }
 
-  .summary p::first-letter {
+  .summary p:first-child::first-letter {
     float: left;
     margin-right: 0.12em;
     font-size: 3.2em;

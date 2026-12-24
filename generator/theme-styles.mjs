@@ -697,6 +697,29 @@ export const blueprintStyles = `
     border-bottom: 1px solid var(--line);
   }
 
+  .summary p {
+    font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
+    font-weight: 400;
+    letter-spacing: normal;
+    line-height: 1.6;
+  }
+
+  .role-header h3 span {
+    display: block;
+    color: var(--accent);
+    font-size: clamp(1rem, 4.4vw, 1.25rem);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  .company {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.5rem;
+    font-size: 0.9375rem;
+    text-wrap: balance;
+  }
+
   .achievements {
     list-style: none;
   }
@@ -721,6 +744,43 @@ export const blueprintStyles = `
 
   .languages li {
     border: 1px solid var(--line);
+  }
+
+  @media (max-width: 760px) {
+    body .resume .resume-header {
+      min-height: 0;
+      padding: 4.5rem 1.25rem 2rem;
+    }
+
+    .resume-header::before {
+      top: 0.75rem;
+      left: 0.75rem;
+    }
+
+    .resume-header::after {
+      right: 0.75rem;
+      bottom: 0.75rem;
+    }
+
+    .contact {
+      margin-top: 1.5rem;
+    }
+
+    .contact::before {
+      font-size: 0.875rem;
+    }
+
+    .resume-section {
+      padding: 2rem 1.25rem;
+    }
+
+    .resume-section > h2 {
+      margin-bottom: 1.25rem;
+    }
+
+    .timeline {
+      gap: 2.5rem;
+    }
   }
 
   @keyframes blueprint-scan {

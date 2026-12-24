@@ -409,7 +409,7 @@ export const editorialArchStyles = `
     border-left: 2px solid var(--accent);
   }
 
-  .summary p::first-letter {
+  .summary p:first-child::first-letter {
     float: left;
     margin: 0.1em 0.12em 0 0;
     color: var(--accent);

@@ -49,6 +49,7 @@ a:hover { text-decoration-thickness: .14em; }
 .cv .contact { display: flex; flex-wrap: wrap; gap: .25rem 1rem; padding: 0; list-style: none; }
 .cv .contact a { display: inline-block; padding-block: .18rem; }.cv .profile { padding: 1.45rem var(--gutter); }
 .cv .summary { max-width: 73ch; }
+.cv .summary p + p { margin-top: .85em; }
 .cv main { padding: 1.75rem var(--gutter) 3.7rem; }
 .cv h2 { margin-bottom: 1rem; border-bottom: 1px solid var(--rule); padding-bottom: .38rem; color: var(--accent); font-size: 1.03rem; font-weight: 750; }
 .cv h3 { color: var(--ink); font-size: 1.33rem; font-weight: 750; line-height: 1.2; }

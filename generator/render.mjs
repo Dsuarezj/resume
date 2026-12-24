@@ -199,8 +199,8 @@ const siteIndexStyles = `
 const renderResumeSections = (content, variant) => `
   ${renderHeader(content.identity, content.contact, variant)}
   ${renderSummary(content.summary)}
-  ${renderExperience(content.experience)}
-  ${content.entrepreneurship ? renderEntrepreneurship(content.entrepreneurship) : ""}
+  ${renderExperience(content.experience, variant)}
+  ${content.entrepreneurship ? renderEntrepreneurship(content.entrepreneurship, variant) : ""}
   <div class="details">
     ${renderSkills(content.skills)}
     ${renderEducation(content.education)}
@@ -239,10 +239,10 @@ export const buildResumeDocument = (content, variant) => {
     ${design.script ? `<script>${design.script}</script>` : ""}
   </body>
 </html>
-`;
+`.replaceAll(/[ \t]+$/gm, "");
 };
 
-const renderDesignCard = (design, designIndex) => `
+const renderDesignCard = (design, designIndex, basePath) => `
   <li class="design-card">
     <p class="card-meta">
       <span>${String(designIndex + 1).padStart(2, "0")} · ${design.collection}</span>
@@ -250,7 +250,7 @@ const renderDesignCard = (design, designIndex) => `
     </p>
     <h3>${design.name}</h3>
     <p>${design.description}</p>
-    <p class="design-links"><a href="./${design.outputFile}" aria-label="${design.name}">${design.name}</a></p>
+    <p class="design-links"><a href="${basePath}/designs/${design.outputFile}" aria-label="${design.name}">${design.name}</a></p>
   </li>
 `;
 
@@ -260,7 +260,7 @@ export const createPdfFileName = (name) =>
     .replaceAll(/\p{Diacritic}/gu, "")
     .replaceAll(" ", "_")}_CV.pdf`;
 
-export const buildSiteIndex = (content, designs) => `<!doctype html>
+export const buildSiteIndex = (content, designs, basePath = ".") => `<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -287,18 +287,38 @@ export const buildSiteIndex = (content, designs) => `<!doctype html>
         <ul class="ats-list">
           <li>
             <strong>Applicant tracking system friendly</strong>
-            <a href="./ats.html">ATS HTML</a>
-            <a href="./${createPdfFileName(content.identity.name)}">ATS PDF</a>
+            <a href="${basePath}/ats/html.html">ATS HTML</a>
+            <a href="${basePath}/${createPdfFileName(content.identity.name)}">ATS PDF</a>
           </li>
         </ul>
       </section>
       <section aria-labelledby="designs-title">
         <h2 id="designs-title">All designs</h2>
-        <ul class="design-grid">
-          ${designs.map((design, designIndex) => renderDesignCard(design, designIndex)).join("")}
+        <ul class="design-grid">${designs.map((design, designIndex) => renderDesignCard(design, designIndex, basePath)).join("")}
         </ul>
       </section>
     </main>
   </body>
 </html>
 `;
+
+export const buildRootDocument = (content, designs, siteConfig) =>
+  siteConfig.showAllAtRoot ? buildSiteIndex(content, designs) : buildResumeDocument(content, siteConfig.defaultDesign);
+
+export const buildAtsPdfRedirectDocument = (content) => {
+  const pdfPath = `../${createPdfFileName(content.identity.name)}`;
+
+  return `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="refresh" content="0; url=${pdfPath}" />
+    <link rel="canonical" href="${pdfPath}" />
+    <title>${content.identity.name} | ATS PDF</title>
+  </head>
+  <body>
+    <p><a href="${pdfPath}">Open ATS PDF</a></p>
+  </body>
+</html>
+`;
+};

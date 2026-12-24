@@ -61,6 +61,9 @@ export const baseStyles = `
     display: contents;
   }
 
+  .summary p + p {
+    margin-top: 0.85em;
+  }
 
   @media (prefers-reduced-motion: reduce) {
     html {

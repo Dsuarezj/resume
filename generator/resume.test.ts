@@ -2,7 +2,13 @@ import { describe, expect, it } from "vitest";
 
 import resumeContent from "../content/resume.json" with { type: "json" };
 import { resumeDesigns } from "./designs.mjs";
-import { buildResumeDocument, buildSiteIndex, createPdfFileName } from "./render.mjs";
+import {
+  buildAtsPdfRedirectDocument,
+  buildResumeDocument,
+  buildRootDocument,
+  buildSiteIndex,
+  createPdfFileName
+} from "./render.mjs";
 
 describe("resume document", () => {
   it("should render the single combined content when using either presentation", () => {
@@ -12,11 +18,11 @@ describe("resume document", () => {
     for (const documentContent of [consoleDocument, atsDocument]) {
       expect(documentContent).toContain("Denisse Suárez");
       expect(documentContent).toContain("Senior Product Engineer");
-      expect(documentContent).toContain("Full-Stack · System Design · Cloud · Security");
+      expect(documentContent).toContain(resumeContent.identity.specialization);
       expect(documentContent).toContain("Porsche Digital");
       expect(documentContent).toContain("Thoughtworks");
       expect(documentContent).toContain("Mi Bus UIO");
-      expect(documentContent).toContain("without technical intervention");
+      expect(documentContent).toContain("publish pages independently");
       expect(documentContent).toContain("A/B tests");
       expect(documentContent).toContain("Incremental Static Regeneration");
       expect(documentContent).toContain("DynamoDB");
@@ -24,12 +30,34 @@ describe("resume document", () => {
       expect(documentContent).toContain("Docker");
       expect(documentContent).toContain("Kubernetes");
       expect(documentContent).toContain("microservices");
-      expect(documentContent).toContain("choose the architecture that fits the context");
+      expect(documentContent).toContain("DynamoDB to MySQL");
+      expect(documentContent).toContain("Apache Kafka");
       expect(documentContent).toContain("85 markets and 14 languages");
       expect(documentContent).not.toContain("portrait.jpg");
       expect(documentContent).not.toContain("tel:");
       expect(documentContent).not.toContain("Driveflex");
     }
+  });
+
+  it.each(["blueprint", "reference-minimal", "ats"])(
+    "should keep the three summary paragraphs separate when rendering %s",
+    (variant) => {
+      const documentContent = buildResumeDocument(resumeContent, variant);
+      const paragraphs = [...documentContent.matchAll(/<p>([^<]+)<\/p>/g)].map((match) => match[1]);
+
+      expect(resumeContent.summary).toHaveLength(3);
+      expect(paragraphs).toEqual(expect.arrayContaining(resumeContent.summary));
+    }
+  );
+
+  it("should show the company before the job title and location when rendering Blueprint experience", () => {
+    const blueprintDocument = buildResumeDocument(resumeContent, "blueprint");
+    const text = blueprintDocument.replaceAll(/<[^>]+>/g, " ").replaceAll(/\s+/g, " ");
+
+    expect(text).toContain("Porsche Digital Senior Product Engineer Barcelona, Spain Aug 2022 to Present");
+    expect(text).toContain(
+      "Thoughtworks Senior Full-Stack Engineer Barcelona, Spain &amp; Quito, Ecuador Aug 2016 to Jul 2022"
+    );
   });
 
   it("should not render a selected-impact section on the web designs", () => {
@@ -65,7 +93,12 @@ describe("resume document", () => {
     const atsDocument = buildResumeDocument(resumeContent, "ats");
 
     expect(atsDocument).toContain("a content platform serving 85 markets and 14 languages");
-    expect(atsDocument).toContain("migration of more than 20,000 website pages from Sitecore to Storyblok");
+    expect(atsDocument).toContain("more than 20,000 pages from Sitecore to Storyblok");
+    expect(atsDocument).toContain("TypeScript tools to automate content and visual validation");
+    expect(atsDocument).toContain("local AI model to deduplicate multilingual content");
+    expect(atsDocument).toContain("99.9% of pages went live without errors or manual intervention");
+    expect(atsDocument).toContain("reducing manual operational work by over 80%");
+    expect(atsDocument).not.toContain("AI-assisted TypeScript");
     expect(atsDocument).toContain("Incremental Static Regeneration (ISR)");
     expect(atsDocument).toContain("CDN (content delivery network)");
     expect(atsDocument).toContain("Prototype.lab()");
@@ -130,17 +163,53 @@ describe("resume document", () => {
   it("should list every design with a link to the single ATS version when building the site index", () => {
     const siteIndex = buildSiteIndex(resumeContent, resumeDesigns);
 
-    expect(siteIndex).toContain('href="./ats.html"');
+    expect(siteIndex).toContain('href="./ats/html.html"');
     expect(siteIndex).toContain('href="./Denisse_Suarez_CV.pdf"');
 
     for (const design of resumeDesigns) {
-      expect(siteIndex).toContain(`href="./${design.outputFile}"`);
+      expect(siteIndex).toContain(`href="./designs/${design.outputFile}"`);
       expect(siteIndex).toContain(design.name);
     }
     expect(siteIndex).toContain("DESIGN_LAB / 28");
     expect(siteIndex).not.toContain("current/");
     expect(siteIndex).not.toContain("refined/");
     expect(siteIndex).not.toContain("editions");
+  });
+
+  it("should prefix links with parent path when building the site index for the all subpath", () => {
+    const allIndex = buildSiteIndex(resumeContent, resumeDesigns, "..");
+
+    expect(allIndex).toContain('href="../ats/html.html"');
+    expect(allIndex).toContain('href="../Denisse_Suarez_CV.pdf"');
+    expect(allIndex).toContain('href="../designs/console.html"');
+  });
+
+  it("should render the configured default design at the root when showAllAtRoot is false", () => {
+    const rootDocument = buildRootDocument(resumeContent, resumeDesigns, {
+      showAllAtRoot: false,
+      defaultDesign: "workbench"
+    });
+
+    expect(rootDocument).toContain('data-variant="workbench"');
+    expect(rootDocument).not.toContain("DESIGN_LAB / 28");
+  });
+
+  it("should render the full design lab at the root when showAllAtRoot is true", () => {
+    const rootDocument = buildRootDocument(resumeContent, resumeDesigns, {
+      showAllAtRoot: true,
+      defaultDesign: "workbench"
+    });
+
+    expect(rootDocument).toContain("DESIGN_LAB / 28");
+    expect(rootDocument).toContain('href="./designs/workbench.html"');
+  });
+
+  it("should redirect directly to the ATS PDF when building the ats subpath page", () => {
+    const atsRedirectDocument = buildAtsPdfRedirectDocument(resumeContent);
+
+    expect(atsRedirectDocument).toContain('http-equiv="refresh"');
+    expect(atsRedirectDocument).toContain('content="0; url=../Denisse_Suarez_CV.pdf"');
+    expect(atsRedirectDocument).toContain('href="../Denisse_Suarez_CV.pdf"');
   });
 
   it("should take the name, initials and PDF file name from the content when the name changes", () => {

@@ -95,6 +95,9 @@ export const renderHeader = (identity, contact, variant) => `
   </header>
 `;
 
+export const renderSummaryParagraphs = (summary) =>
+  summary.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("");
+
 export const renderSummary = (summary) => `
   <section
     id="professional-summary"
@@ -102,7 +105,7 @@ export const renderSummary = (summary) => `
     aria-labelledby="professional-summary-title"
   >
     <h2 id="professional-summary-title">Professional Summary</h2>
-    <p>${escapeHtml(summary)}</p>
+    <div>${renderSummaryParagraphs(summary)}</div>
   </section>
 `;
 
@@ -128,13 +131,27 @@ export const renderSkills = (skills) => `
   </section>
 `;
 
-const renderRole = (role) => `
+const renderRoleHeading = (position, variant) => {
+  const company = escapeHtml(position.company);
+  const title = escapeHtml(position.role);
+  const location = escapeHtml(position.location);
+  const dates = `${renderDate(position.startDate)} to ${renderDate(position.endDate)}`;
+
+  if (variant === "blueprint") {
+    return `<h3>${company} <span>${title}</span></h3>
+          <p class="company"><span>${location}</span> <span>${dates}</span></p>`;
+  }
+
+  return `<h3>${title}, ${company}</h3>
+          <p class="company">${location} · ${dates}</p>`;
+};
+
+const renderRole = (role, variant) => `
   <article class="role">
     <div class="role-content">
       <header class="role-header">
         <div>
-          <h3>${escapeHtml(role.role)}, ${escapeHtml(role.company)}</h3>
-          <p class="company">${escapeHtml(role.location)} · ${renderDate(role.startDate)} to ${renderDate(role.endDate)}</p>
+          ${renderRoleHeading(role, variant)}
         </div>
       </header>
       <ul class="achievements">
@@ -144,7 +161,7 @@ const renderRole = (role) => `
   </article>
 `;
 
-export const renderExperience = (experience) => `
+export const renderExperience = (experience, variant) => `
   <section
     id="professional-experience"
     class="resume-section experience"
@@ -152,15 +169,15 @@ export const renderExperience = (experience) => `
   >
     <h2 id="professional-experience-title">Professional Experience</h2>
     <div class="timeline">
-      ${experience.map(renderRole).join("")}
+      ${experience.map((role) => renderRole(role, variant)).join("")}
     </div>
   </section>
 `;
 
-export const renderEntrepreneurship = (entrepreneurship) => `
+export const renderEntrepreneurship = (entrepreneurship, variant) => `
   <section class="resume-section entrepreneurship" aria-labelledby="entrepreneurship-title">
     <h2 id="entrepreneurship-title">Entrepreneurial Experience</h2>
-    ${renderRole(entrepreneurship)}
+    ${renderRole(entrepreneurship, variant)}
   </section>
 `;
 

@@ -3,7 +3,7 @@
     "name": "Denisse Suárez",
     "title": "Senior Product Engineer",
     "specialization": "Full-Stack · System Design · Cloud · Security",
-    "introduction": "I build products end to end, and the reusable pieces that let them grow. Most of my work happens where product decisions and architecture meet."
+    "introduction": "I help shape product decisions, design the systems behind them and stay hands-on from idea to production."
   },
   "contact": {
     "location": "Barcelona, Spain",
@@ -25,67 +25,53 @@
       }
     ]
   },
-  "summary": "Product engineer with 10+ years building secure, scalable products across frontend and backend, working with relational and non-relational databases. I help teams understand the problem, choose the architecture that fits the context, and ship from proof of concept to production. I anchor the team’s technical decisions and automate repetitive work so quality keeps up with speed. I use AI efficiently as an enabler of my potential, to achieve better results that remain sustainable over time. I have worked with distributed teams across Europe and America, and I shape practices that make a team high-performing.",
+  "summary": [
+    "I bring over a decade of experience building products with distributed teams across Europe and the Americas.",
+    "My experience ranges from building accessible interfaces to designing distributed systems, working with synchronous and event-driven architectures, cloud infrastructure and relational and non-relational databases.",
+    "I guide technical decisions, mentor engineers and build tools that help teams work more effectively. I use AI and coding agents to explore alternatives, challenge assumptions and accelerate delivery while maintaining engineering quality."
+  ],
   "skills": [
     {
-      "category": "Languages",
-      "items": [
-        "TypeScript",
-        "JavaScript",
-        "Java",
-        "Kotlin",
-        "Scala"
-      ]
+      "category": "Programming Languages",
+      "items": ["TypeScript", "JavaScript", "Java", "Kotlin", "Scala"]
     },
     {
-      "category": "Data",
-      "items": [
-        "PostgreSQL",
-        "DynamoDB",
-        "SQL"
-      ]
+      "category": "Frontend & CMS",
+      "items": ["React", "Astro.js", "Vue", "Storyblok", "Sitecore", "Web Accessibility"]
     },
     {
-      "category": "Frameworks & CMS",
-      "items": [
-        "React",
-        "Astro",
-        "Spring Boot",
-        "Node.js",
-        "Storyblok",
-        "Sitecore"
-      ]
+      "category": "Backend",
+      "items": ["Node.js", "Spring Boot", "REST APIs", "Apache Kafka", "Multithreading"]
     },
     {
-      "category": "Architecture & cloud",
+      "category": "Databases",
+      "items": ["PostgreSQL", "MySQL", "DynamoDB", "SQL"]
+    },
+    {
+      "category": "Architecture",
       "items": [
-        "System design",
+        "System Design",
+        "Distributed Systems",
         "Microservices",
-        "Distributed systems",
-        "Docker",
-        "Kubernetes",
-        "AWS",
-        "Vercel",
-        "CDN",
-        "REST APIs",
-        "Domain-driven design",
-        "Application security",
-        "OAuth 2.0",
-        "OpenID Connect"
+        "Event-Driven Architecture",
+        "Domain-Driven Design"
       ]
     },
     {
-      "category": "Quality & delivery",
-      "items": [
-        "Playwright",
-        "Vitest",
-        "JUnit",
-        "TDD",
-        "CI/CD",
-        "Visual regression testing",
-        "Observability",
-        "Refactoring"
-      ]
+      "category": "Cloud & Infrastructure",
+      "items": ["AWS", "Docker", "Kubernetes", "Vercel", "CDN", "CI/CD"]
+    },
+    {
+      "category": "Security",
+      "items": ["Application Security", "Secure by Design", "OAuth 2.0", "OpenID Connect"]
+    },
+    {
+      "category": "Quality & Delivery",
+      "items": ["TDD", "Playwright", "Vitest", "JUnit", "Visual Regression Testing", "Observability", "Refactoring"]
+    },
+    {
+      "category": "AI-Assisted Engineering",
+      "items": ["Coding Agents", "Local Models", "Multilingual Content Deduplication"]
     }
   ],
   "experience": [
@@ -96,11 +82,12 @@
       "startDate": "2022-08",
       "endDate": "Present",
       "achievements": [
-        "Built Porsche’s Digital Journey Builder, a content platform serving 85 markets and 14 languages, as reusable Astro, React and Node.js modules and Storyblok schemas, accessible by default. Editors now launch pages across markets without technical intervention.",
-        "Defined the strategy and built the AI-assisted TypeScript tooling for the migration of more than 20,000 website pages from Sitecore to Storyblok, with the site live the whole time. Automated content and visual comparison cut testing from 40 hours to 2, kept quality at 99.9% and helped finish in 8 months instead of 11.",
-        "As security champion, shaped architecture decisions for China-market compliance, secure backend integrations, CDN (content delivery network) behavior and abuse protection. Moved image-rich pages to Incremental Static Regeneration (ISR), bringing delivery down from seconds to milliseconds.",
-        "Took Porsche’s subscription platform from proof of concept to production in Germany, its largest market. Built on Java microservices and DynamoDB, it cut operating time by more than 80%.",
-        "As people lead, I mentor engineers and help them grow, shaping the team’s culture and writing its technical guides."
+        "Designed and built Porsche’s Digital Journey Builder, a content platform serving 85 markets and 14 languages. I built accessibility into reusable Astro.js and React components and connected them to Node.js services and Storyblok schemas so editors can publish pages independently.",
+        "Defined the strategy for migrating more than 20,000 pages from Sitecore to Storyblok without interrupting the live website. Used a local AI model to deduplicate multilingual content and built TypeScript tools to automate content and visual validation during dry runs. As a result, 99.9% of pages went live without errors or manual intervention from the development team. Testing time dropped from 40 hours to 2, and the migration was completed in 8 months instead of 11.",
+        "Shaped the caching strategy for image-heavy pages. Introducing Incremental Static Regeneration (ISR) and tuning the CDN (content delivery network) cut delivery times from seconds to milliseconds. Built and optimized CI/CD pipelines to make deployments safer and more efficient.",
+        "As security champion, I work with engineers and QA to address security from feature design through release. I coordinate penetration testing, guide decisions on secure backend integrations, abuse prevention and compliance in China, and organize Capture the Flag sessions for teams across the office.",
+        "Took Porsche’s subscription platform from proof of concept to production in Germany, its largest market. Helped stabilize and automate payment processing, notifications and reconciliation, reducing manual operational work by over 80%. Worked on Java microservices using multithreading to coordinate identity verification, customer activation, vehicle availability and contract creation. Contributed to the migration from DynamoDB to MySQL to support future product growth.",
+        "As a people lead, I mentor engineers, support their professional growth and help them make technical decisions. I turn lessons from our projects into practical guides that help the team work more independently."
       ]
     },
     {
@@ -110,12 +97,11 @@
       "startDate": "2016-08",
       "endDate": "2022-07",
       "achievements": [
-        "Ran A/B tests with product and design on a leading European automotive marketplace, improving conversion.",
-        "Made the architecture decisions and refactored the marketplace into reusable pieces for new markets, cutting the time to open a new market from two sprints to one afternoon.",
-        "Implemented OAuth 2.0 and OpenID Connect authentication across the mobile app and its Docker microservices for a South American airline with more than 1 million unique users a month. Negative app-store reviews dropped by 70%.",
-        "Built an automated testing system for an asynchronous fintech platform running as microservices on Docker and Kubernetes. Before it, 8 out of 10 deploys introduced bugs in production; afterwards, errors were caught in the pipeline and the team could release to production with confidence.",
-        "Worked across React, Vue, TypeScript, Java, Kotlin and Scala, choosing relational or non-relational databases and the architecture each problem needed, with TDD, CI/CD, clean code, domain-driven design and evolutionary architecture.",
-        "Created and led Prototype.lab(), an internal program that paired available consultants with entrepreneurs and artists, guiding the team through the architecture and implementation of fast, user-centered prototypes."
+        "Reworked the architecture of a leading European automotive marketplace so teams could reuse components across markets. Launching in a new market went from two sprints to one afternoon. Partnered with product and design on A/B tests that improved conversion.",
+        "At a bank, eight out of ten deployments introduced production bugs. Built an automated testing system for its distributed platform on Docker and Kubernetes so the delivery pipeline could catch failures before release. Once it was running, I moved into backend development, adding features to existing event-driven microservices using Apache Kafka.",
+        "Implemented OAuth 2.0 and OpenID Connect authentication across a South American airline’s mobile app and backend microservices, serving over one million unique users a month. Negative app-store reviews dropped by 70%.",
+        "Worked across React, Vue, TypeScript, Java, Kotlin and Scala, using test-driven development, continuous delivery and domain-driven design to evolve systems as business needs changed.",
+        "Created and led Prototype.lab(), an internal program connecting consultants with entrepreneurs and artists. Guided teams from product discovery through architecture and implementation to turn early ideas into working prototypes."
       ]
     }
   ],

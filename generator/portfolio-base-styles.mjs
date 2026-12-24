@@ -273,6 +273,12 @@ export const portfolioBaseStyles = `
       padding: 3.75rem 1.5rem;
     }
 
+    .eyebrow,
+    .resume-section > h2,
+    .skill-group li {
+      font-size: 0.875rem;
+    }
+
     .summary {
       display: block;
     }
@@ -312,9 +318,23 @@ export const portfolioMobileStyles = `
     }
 
     body .section-navigation a {
+      display: inline-flex;
       flex: none;
+      align-items: center;
+      min-height: 2.75rem;
       padding: 0.75rem 0.5rem;
+      font-size: 0.8125rem;
       white-space: nowrap;
+    }
+
+    .resume .contact a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
+    }
+
+    .resume .languages li span {
+      text-align: right;
     }
 
     body .section-navigation a::before,
@@ -336,9 +356,12 @@ export const portfolioMobileStyles = `
   }
 
   @media (max-width: 370px) {
+    body .section-navigation {
+      padding-inline: 0;
+    }
+
     body .section-navigation a {
       padding-inline: 0.2rem;
-      font-size: 0.68rem;
       letter-spacing: 0;
     }
   }
