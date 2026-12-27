@@ -43,12 +43,12 @@ describe("resume document", () => {
   });
 
   it.each(["blueprint", "reference-minimal", "ats"])(
-    "should keep the three summary paragraphs separate when rendering %s",
+    "should keep the single summary paragraph intact when rendering %s",
     (variant) => {
       const documentContent = buildResumeDocument(resumeContent, variant);
       const paragraphs = [...documentContent.matchAll(/<p>([^<]+)<\/p>/g)].map((match) => match[1]);
 
-      expect(resumeContent.summary).toHaveLength(3);
+      expect(resumeContent.summary).toHaveLength(1);
       expect(paragraphs).toEqual(expect.arrayContaining(resumeContent.summary));
     }
   );
@@ -97,7 +97,7 @@ describe("resume document", () => {
 
     expect(atsDocument).toContain("a content platform serving 85 market sites in 14 languages");
     expect(atsDocument).toContain("20,000+ pages from Sitecore to Storyblok");
-    expect(atsDocument).toContain("99.9% of pages went live without developer intervention");
+    expect(atsDocument).toContain("99.9% of pages going live without developer intervention");
     expect(atsDocument).toMatch(/<li>[^<]*subscription platform[^<]*manual work by over 80%[^<]*<\/li>/);
     expect(atsDocument).not.toContain("AI-assisted TypeScript");
     expect(atsDocument).toContain("Incremental Static Regeneration (ISR)");

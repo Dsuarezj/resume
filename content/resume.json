@@ -6,7 +6,7 @@
     "introduction": "I help shape product decisions, design the systems behind them and stay hands-on from idea to production."
   },
   "contact": {
-    "location": "Barcelona, Spain",
+    "location": "Barcelona, Spain · EU work authorized",
     "links": [
       {
         "type": "email",
@@ -26,14 +26,19 @@
     ]
   },
   "summary": [
-    "I’m a product engineer with over a decade of experience building software with distributed teams across Europe and the Americas. I’m drawn to products that make people’s everyday lives easier.",
-    "I work across frontend and backend, from accessible interfaces to distributed systems. I enjoy questioning assumptions and finding simple solutions to complex problems as products evolve.",
-    "I lead technical design and have mentored eight engineers, helping them grow their technical skills and architectural thinking. I help teams beyond engineering simplify and automate their work securely. I use AI agents to challenge my assumptions, accelerate development and validate solutions before release."
+    "Product engineer with 10+ years building software with distributed teams across Europe and the Americas. I’m drawn to products that make people’s everyday lives easier. I work across frontend, backend and distributed systems, from accessible interfaces to secure production platforms. I lead technical design, question assumptions and simplify complex products as they evolve. I use AI agents and automation to challenge decisions, accelerate development and validate solutions before release, while helping teams beyond engineering work more safely and efficiently."
   ],
   "skills": [
     {
       "category": "Programming Languages",
-      "items": ["TypeScript", "JavaScript", "Java", "Python", "Kotlin", "Scala"]
+      "items": [
+        "TypeScript",
+        "JavaScript",
+        "Java",
+        "Python",
+        "Kotlin",
+        "Scala"
+      ]
     },
     {
       "category": "Frontend & CMS",
@@ -50,11 +55,22 @@
     },
     {
       "category": "Backend",
-      "items": ["Node.js", "Spring Boot", "REST APIs", "Apache Kafka", "Multithreading"]
+      "items": [
+        "Node.js",
+        "Spring Boot",
+        "REST APIs",
+        "Apache Kafka",
+        "Multithreading"
+      ]
     },
     {
       "category": "Databases",
-      "items": ["PostgreSQL", "MySQL", "DynamoDB", "SQL"]
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "DynamoDB",
+        "SQL"
+      ]
     },
     {
       "category": "Architecture",
@@ -68,7 +84,14 @@
     },
     {
       "category": "Cloud & Infrastructure",
-      "items": ["AWS", "Docker", "Kubernetes", "Vercel", "CDN", "CI/CD"]
+      "items": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Vercel",
+        "CDN",
+        "CI/CD"
+      ]
     },
     {
       "category": "Security",
@@ -84,7 +107,15 @@
     },
     {
       "category": "Quality & Delivery",
-      "items": ["TDD", "Playwright", "Vitest", "JUnit", "Visual Regression Testing", "Observability", "Refactoring"]
+      "items": [
+        "TDD",
+        "Playwright",
+        "Vitest",
+        "JUnit",
+        "Visual Regression Testing",
+        "Observability",
+        "Refactoring"
+      ]
     },
     {
       "category": "Applied AI & Automation",
@@ -105,13 +136,12 @@
       "startDate": "2022-08",
       "endDate": "Present",
       "achievements": [
-        "Co-built Porsche’s Digital Journey Builder, a content platform serving 85 market sites in 14 languages. I developed accessible, reusable Astro.js and React components and connected them to Storyblok schemas, so editors can publish pages without developer support.",
-        "Planned migration dry runs and developed automated visual comparison checks for the team’s TypeScript tooling, reducing testing time by 95% (from 40 hours to 2). These improvements helped the team migrate 20,000+ pages from Sitecore to Storyblok three months ahead of schedule without downtime. 99.9% of pages went live without developer intervention.",
-        "Built a Python pipeline that removed 5,243 duplicate modules across 3,390 CMS entries using BGE-M3 embeddings and cosine similarity. Automated checks and rollback preserved content localization and page structure.",
-        "Shaped the caching strategy for image-heavy pages. Introducing Incremental Static Regeneration (ISR) and tuning the CDN (content delivery network) cut delivery times from seconds to milliseconds. Built and optimized CI/CD pipelines to make deployments safer and more efficient.",
-        "Took Porsche’s subscription platform from proof of concept to production in Germany, its largest market. Developed multithreaded Java microservices for identity verification, customer activation, vehicle availability checks and contract creation. Contributed to the migration from DynamoDB to MySQL. Worked with the team to automate payment processing, notifications and reconciliation. Together, these changes reduced manual work by over 80% after launch.",
-        "Supported teams outside engineering with internal tools and automation. Product and QA can explore product data and retrieve metrics through MCP, and UX designers can prototype with AI in a controlled environment I set up. I also helped the Backbone team automate invoice processing and onboarding using Power Automate and Python.",
-        "As Security Champion, I conduct threat modeling and vulnerability assessments, coordinate penetration testing and define OWASP-aligned mitigations. I guide decisions on secure integrations, abuse prevention and compliance in China, and organize Capture the Flag sessions."
+        "Co-built Porsche’s Digital Journey Builder, a content platform serving 85 market sites in 14 languages, with accessible, reusable Astro.js and React components connected to Storyblok schemas so editors can publish pages without developer support. Shaped the caching, CDN (content delivery network) and Incremental Static Regeneration (ISR) strategy, cutting delivery times from seconds to milliseconds, and improved CI/CD pipelines for safer, more efficient deployments.",
+        "Planned migration dry runs and built automated visual comparison checks for the team’s TypeScript tooling, reducing testing time by 95% (from 40 hours to 2). Helped migrate 20,000+ pages from Sitecore to Storyblok three months ahead of schedule without downtime, with 99.9% of pages going live without developer intervention.",
+        "Built a Python pipeline using BGE-M3 embeddings and cosine similarity that removed 5,243 duplicate modules across 3,390 CMS entries, with automated checks and rollback preserving localization and page structure.",
+        "Took Porsche’s subscription platform from proof of concept to production in Germany, its largest market. Developed multithreaded Java microservices for identity verification, customer activation, vehicle availability and contract creation, contributed to the migration from DynamoDB to MySQL, and helped automate payments, notifications and reconciliation, reducing manual work by over 80%.",
+        "Built internal tools and automation for teams outside engineering, including a controlled MCP environment where Product and QA can explore product data and retrieve metrics, and Python and Power Automate workflows for invoice processing and onboarding.",
+        "As Security Champion, conduct threat modeling and vulnerability assessments, coordinate penetration testing, define OWASP-aligned mitigations, guide secure integrations, abuse prevention and compliance in China, and organize Capture the Flag sessions. Mentor eight engineers, helping them grow their technical skills and architectural thinking."
       ]
     },
     {
