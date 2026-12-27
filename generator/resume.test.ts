@@ -22,7 +22,7 @@ describe("resume document", () => {
       expect(documentContent).toContain("Porsche Digital");
       expect(documentContent).toContain("Thoughtworks");
       expect(documentContent).toContain("Mi Bus UIO");
-      expect(documentContent).toContain("publish pages independently");
+      expect(documentContent).toContain("publish pages without developer support");
       expect(documentContent).toContain("A/B tests");
       expect(documentContent).toContain("Incremental Static Regeneration");
       expect(documentContent).toContain("DynamoDB");
@@ -32,7 +32,10 @@ describe("resume document", () => {
       expect(documentContent).toContain("microservices");
       expect(documentContent).toContain("DynamoDB to MySQL");
       expect(documentContent).toContain("Apache Kafka");
-      expect(documentContent).toContain("85 markets and 14 languages");
+      expect(documentContent).toContain("85 market sites in 14 languages");
+      expect(documentContent).toContain("Internationalization (i18n)");
+      expect(documentContent).toContain("Localization (l10n)");
+      expect(documentContent).toContain("Secure by Design");
       expect(documentContent).not.toContain("portrait.jpg");
       expect(documentContent).not.toContain("tel:");
       expect(documentContent).not.toContain("Driveflex");
@@ -92,12 +95,10 @@ describe("resume document", () => {
   it("should explain what the work was about when rendering the ATS experience", () => {
     const atsDocument = buildResumeDocument(resumeContent, "ats");
 
-    expect(atsDocument).toContain("a content platform serving 85 markets and 14 languages");
-    expect(atsDocument).toContain("more than 20,000 pages from Sitecore to Storyblok");
-    expect(atsDocument).toContain("TypeScript tools to automate content and visual validation");
-    expect(atsDocument).toContain("local AI model to deduplicate multilingual content");
-    expect(atsDocument).toContain("99.9% of pages went live without errors or manual intervention");
-    expect(atsDocument).toContain("reducing manual operational work by over 80%");
+    expect(atsDocument).toContain("a content platform serving 85 market sites in 14 languages");
+    expect(atsDocument).toContain("20,000+ pages from Sitecore to Storyblok");
+    expect(atsDocument).toContain("99.9% of pages went live without developer intervention");
+    expect(atsDocument).toMatch(/<li>[^<]*subscription platform[^<]*manual work by over 80%[^<]*<\/li>/);
     expect(atsDocument).not.toContain("AI-assisted TypeScript");
     expect(atsDocument).toContain("Incremental Static Regeneration (ISR)");
     expect(atsDocument).toContain("CDN (content delivery network)");
@@ -105,6 +106,22 @@ describe("resume document", () => {
     expect(atsDocument).toContain("Languages");
     expect(atsDocument).not.toContain("Automated publishing on Porsche’s global website.");
   });
+
+  it.each(["ats", "blueprint"])(
+    "should show migration testing before content deduplication as separate projects when rendering %s",
+    (variant) => {
+      const documentContent = buildResumeDocument(resumeContent, variant);
+      const items = [...documentContent.matchAll(/<li>([^<]+)<\/li>/g)].map((match) => match[1]);
+      const testingIndex = items.findIndex((item) => item.includes("TypeScript") && item.includes("40 hours to 2"));
+      const deduplicationIndex = items.findIndex(
+        (item) => item.includes("BGE-M3") && item.includes("5,243 duplicate modules")
+      );
+
+      expect(testingIndex).toBeGreaterThanOrEqual(0);
+      expect(deduplicationIndex).toBeGreaterThan(testingIndex);
+      expect(documentContent).toContain("Model Context Protocol (MCP)");
+    }
+  );
 
   it("should provide twenty-eight distinct accessible responsive designs when building the portfolio", () => {
     expect(resumeDesigns).toHaveLength(28);
@@ -153,7 +170,7 @@ describe("resume document", () => {
       expect(referenceDocument).toContain("Senior Product Engineer, Porsche Digital");
       expect(referenceDocument).toContain("Aug 2022 to Present");
       expect(referenceDocument).toContain("Spanish (native)");
-      expect(referenceDocument).toContain("TypeScript, JavaScript, Java, Kotlin, Scala");
+      expect(referenceDocument).toContain("TypeScript, JavaScript, Java, Python, Kotlin, Scala");
       expect(referenceDocument).toContain("Mi Bus UIO");
       expect(referenceDocument).not.toContain("portrait-frame");
       expect(referenceDocument).not.toContain("portrait.jpg");

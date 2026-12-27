@@ -6,6 +6,12 @@ export const atsStyles = `
   @page {
     size: A4;
     margin: 15mm;
+
+    @bottom-right {
+      content: counter(page) " / " counter(pages);
+      font: 9pt Arial, sans-serif;
+      color: var(--muted);
+    }
   }
 
   :root {
@@ -111,11 +117,11 @@ export const atsStyles = `
   }
 
   .role {
-    break-inside: avoid;
     margin-bottom: 13px;
   }
 
   .role-header {
+    break-after: avoid;
     display: flex;
     align-items: baseline;
     justify-content: space-between;
@@ -149,12 +155,9 @@ export const atsStyles = `
   }
 
   .achievements li {
+    break-inside: avoid;
     margin-bottom: 3px;
     padding-left: 2px;
-  }
-
-  .entrepreneurship {
-    break-before: page;
   }
 
   .entrepreneurship .role {

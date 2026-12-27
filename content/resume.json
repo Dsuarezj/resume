@@ -26,18 +26,27 @@
     ]
   },
   "summary": [
-    "I’m drawn to products that improve people’s everyday lives. I’ve spent over a decade building software with distributed teams across Europe and the Americas.",
-    "I build accessible interfaces and design distributed systems using synchronous APIs, event-driven services, cloud infrastructure and relational and non-relational databases.",
-    "I guide technical decisions, mentor engineers and build tools for my teams. I use AI coding agents to challenge assumptions, explore alternatives and test solutions before release."
+    "I’m a product engineer with over a decade of experience building software with distributed teams across Europe and the Americas. I’m drawn to products that make people’s everyday lives easier.",
+    "I work across frontend and backend, from accessible interfaces to distributed systems. I enjoy questioning assumptions and finding simple solutions to complex problems as products evolve.",
+    "I lead technical design and have mentored eight engineers, helping them grow their technical skills and architectural thinking. I help teams beyond engineering simplify and automate their work securely. I use AI agents to challenge my assumptions, accelerate development and validate solutions before release."
   ],
   "skills": [
     {
       "category": "Programming Languages",
-      "items": ["TypeScript", "JavaScript", "Java", "Kotlin", "Scala"]
+      "items": ["TypeScript", "JavaScript", "Java", "Python", "Kotlin", "Scala"]
     },
     {
       "category": "Frontend & CMS",
-      "items": ["React", "Astro.js", "Vue", "Storyblok", "Sitecore", "Web Accessibility"]
+      "items": [
+        "React",
+        "Astro.js",
+        "Vue",
+        "Storyblok",
+        "Sitecore",
+        "Web Accessibility",
+        "Internationalization (i18n)",
+        "Localization (l10n)"
+      ]
     },
     {
       "category": "Backend",
@@ -63,15 +72,29 @@
     },
     {
       "category": "Security",
-      "items": ["Application Security", "Secure by Design", "OAuth 2.0", "OpenID Connect"]
+      "items": [
+        "Application Security",
+        "Secure by Design",
+        "Threat Modeling",
+        "OWASP",
+        "Vulnerability Assessment",
+        "OAuth 2.0",
+        "OpenID Connect"
+      ]
     },
     {
       "category": "Quality & Delivery",
       "items": ["TDD", "Playwright", "Vitest", "JUnit", "Visual Regression Testing", "Observability", "Refactoring"]
     },
     {
-      "category": "AI-Assisted Engineering",
-      "items": ["Coding Agents", "Local Models", "Multilingual Content Deduplication"]
+      "category": "Applied AI & Automation",
+      "items": [
+        "Agentic Development Workflows",
+        "Model Context Protocol (MCP)",
+        "Sentence Transformers",
+        "Multilingual Embeddings",
+        "Power Automate"
+      ]
     }
   ],
   "experience": [
@@ -82,12 +105,13 @@
       "startDate": "2022-08",
       "endDate": "Present",
       "achievements": [
-        "Designed and built Porsche’s Digital Journey Builder, a content platform serving 85 markets and 14 languages. I built accessibility into reusable Astro.js and React components and connected them to Node.js services and Storyblok schemas so editors can publish pages independently.",
-        "Defined the strategy for migrating more than 20,000 pages from Sitecore to Storyblok without interrupting the live website. Used a local AI model to deduplicate multilingual content and built TypeScript tools to automate content and visual validation during dry runs. As a result, 99.9% of pages went live without errors or manual intervention from the development team. Testing time dropped from 40 hours to 2, and the migration was completed in 8 months instead of 11.",
+        "Co-built Porsche’s Digital Journey Builder, a content platform serving 85 market sites in 14 languages. I developed accessible, reusable Astro.js and React components and connected them to Storyblok schemas, so editors can publish pages without developer support.",
+        "Planned migration dry runs and developed automated visual comparison checks for the team’s TypeScript tooling, reducing testing time by 95% (from 40 hours to 2). These improvements helped the team migrate 20,000+ pages from Sitecore to Storyblok three months ahead of schedule without downtime. 99.9% of pages went live without developer intervention.",
+        "Built a Python pipeline that removed 5,243 duplicate modules across 3,390 CMS entries using BGE-M3 embeddings and cosine similarity. Automated checks and rollback preserved content localization and page structure.",
         "Shaped the caching strategy for image-heavy pages. Introducing Incremental Static Regeneration (ISR) and tuning the CDN (content delivery network) cut delivery times from seconds to milliseconds. Built and optimized CI/CD pipelines to make deployments safer and more efficient.",
-        "As security champion, I work with engineers and QA to address security from feature design through release. I coordinate penetration testing, guide decisions on secure backend integrations, abuse prevention and compliance in China, and organize Capture the Flag sessions for teams across the office.",
-        "Took Porsche’s subscription platform from proof of concept to production in Germany, its largest market. Helped stabilize and automate payment processing, notifications and reconciliation, reducing manual operational work by over 80%. Worked on Java microservices using multithreading to coordinate identity verification, customer activation, vehicle availability and contract creation. Contributed to the migration from DynamoDB to MySQL to support future product growth.",
-        "As a people lead, I mentor engineers, support their professional growth and help them make technical decisions. I turn lessons from our projects into practical guides that help the team work more independently."
+        "Took Porsche’s subscription platform from proof of concept to production in Germany, its largest market. Developed multithreaded Java microservices for identity verification, customer activation, vehicle availability checks and contract creation. Contributed to the migration from DynamoDB to MySQL. Worked with the team to automate payment processing, notifications and reconciliation. Together, these changes reduced manual work by over 80% after launch.",
+        "Supported teams outside engineering with internal tools and automation. Product and QA can explore product data and retrieve metrics through MCP, and UX designers can prototype with AI in a controlled environment I set up. I also helped the Backbone team automate invoice processing and onboarding using Power Automate and Python.",
+        "As Security Champion, I conduct threat modeling and vulnerability assessments, coordinate penetration testing and define OWASP-aligned mitigations. I guide decisions on secure integrations, abuse prevention and compliance in China, and organize Capture the Flag sessions."
       ]
     },
     {
@@ -98,9 +122,10 @@
       "endDate": "2022-07",
       "achievements": [
         "Reworked the architecture of a leading European automotive marketplace so teams could reuse components across markets. Launching in a new market went from two sprints to one afternoon. Partnered with product and design on A/B tests that improved conversion.",
-        "At a bank, eight out of ten deployments introduced production bugs. Built an automated testing system for its distributed platform on Docker and Kubernetes so the delivery pipeline could catch failures before release. Once it was running, I moved into backend development, adding features to existing event-driven microservices using Apache Kafka.",
+        "At a bank, eight in ten deployments introduced production bugs. I built a TypeScript test suite that caught those regressions in the delivery pipeline before release, and made it extensible: developers ran tests locally, validated changes in one pipeline run, and nightly jobs flagged discrepancies.",
+        "Developed features for event-driven microservices using Apache Kafka on the bank’s distributed platform, which ran on Docker and Kubernetes.",
         "Implemented OAuth 2.0 and OpenID Connect authentication across a South American airline’s mobile app and backend microservices, serving over one million unique users a month. Negative app-store reviews dropped by 70%.",
-        "Worked across React, Vue, TypeScript, Java, Kotlin and Scala, using test-driven development, continuous delivery and domain-driven design to evolve systems as business needs changed.",
+        "Applied test-driven development, continuous delivery and domain-driven design across automotive, banking and aviation projects, adapting engineering practices to each product’s needs.",
         "Created and led Prototype.lab(), an internal program connecting consultants with entrepreneurs and artists. Guided teams from product discovery through architecture and implementation to turn early ideas into working prototypes."
       ]
     }
