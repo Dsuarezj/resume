@@ -26,7 +26,7 @@
     ]
   },
   "summary": [
-    "Product engineer with 10+ years building software with distributed teams across Europe and the Americas. I’m drawn to products that make people’s everyday lives easier. I work across frontend, backend and distributed systems, from accessible interfaces to secure production platforms. I lead technical design, question assumptions and simplify complex products as they evolve. I use AI agents and automation to challenge decisions, accelerate development and validate solutions before release, while helping teams beyond engineering work more safely and efficiently."
+    "Product engineer with 10+ years building software with distributed teams across Europe and the Americas. I’m drawn to products that make people’s everyday lives easier. I work across frontend, backend and distributed systems, from accessible interfaces to secure production platforms. I lead technical design, mentor engineers, question assumptions and simplify complex products as they evolve. I use AI agents and automation to challenge decisions, accelerate development and validate solutions before release, while helping teams beyond engineering work more safely and efficiently."
   ],
   "skills": [
     {
@@ -141,7 +141,7 @@
         "Built a Python pipeline using BGE-M3 embeddings and cosine similarity that removed 5,243 duplicate modules across 3,390 CMS entries, with automated checks and rollback preserving localization and page structure.",
         "Took Porsche’s subscription platform from proof of concept to production in Germany, its largest market. Developed multithreaded Java microservices for identity verification, customer activation, vehicle availability and contract creation, contributed to the migration from DynamoDB to MySQL, and helped automate payments, notifications and reconciliation, reducing manual work by over 80%.",
         "Built internal tools and automation for teams outside engineering, including a controlled MCP environment where Product and QA can explore product data and retrieve metrics, and Python and Power Automate workflows for invoice processing and onboarding.",
-        "As Security Champion, conduct threat modeling and vulnerability assessments, coordinate penetration testing, define OWASP-aligned mitigations, guide secure integrations, abuse prevention and compliance in China, and organize Capture the Flag sessions. Mentor eight engineers, helping them grow their technical skills and architectural thinking."
+        "As Security Champion, conduct threat modeling and vulnerability assessments, coordinate penetration testing, define OWASP-aligned mitigations, guide secure integrations, abuse prevention and compliance in China, and organize Capture the Flag sessions."
       ]
     },
     {
