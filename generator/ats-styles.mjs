@@ -77,6 +77,7 @@ export const atsStyles = `
   }
 
   .resume-section > h2 {
+    break-after: avoid;
     margin: 0 0 6px;
     color: var(--accent);
     font-size: 10.5pt;
